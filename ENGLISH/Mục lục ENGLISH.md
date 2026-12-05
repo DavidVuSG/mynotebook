@@ -19,6 +19,7 @@ Cách học: đọc **Template** → làm bài trong **Practice** → ghi lại 
 **Practice**
 - [[14-08-2026 Task 1 - Art club]]
 - [[23-08-2026 Task 1 - Magazines]]
+- [[05-12-2026 Test - New apartment và Online learning (Task 1 và 2)]]
 - [[Đề AJC - Part-time job (Task 1 và 2)]]
 - [[Bài mẫu - Pet shop và Fame (Task 1 và 2)]]
 
