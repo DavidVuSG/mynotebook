@@ -50,6 +50,76 @@ Nguyen Vu
 
 # My Practice ver 2
 
+Hi Tom,
+
+Thanks for your email. It was great to hear from you, and I'm so excited that you're coming to Vietnam next month.
+
+My new apartment is so nice and beautiful, exactly fit to me. It's much bigger and brighter, more quietly than my old one, which was small and so noise. To upgrade my room, I have recently also bought some new furniture, such as my new desk, a larger chair and a new PC, so now I can work more comfortably and more productively. After work, I have joined the new fresh air, which helps me come up with new ideas and more relaxingly
+
+Of course, you could stay with me! My new apartment have more room for us, I have a spare room which is so comfort to you, you have a new space to work, also reduct expensive and save money instead rent room in hotel. It'll be a great chance for us to catch up, and to cook together, and you can tell me all about your country. 
+
+There're a lot of thing we can do together in my home. I can take you to the Ho Chi Minh city Museum, and to the AEON Mall to shoping, and in the evening we can try some street food in District 1, and also at the night market near my place. Now a new thing you and I must try, it run and walk together in near park. If you like movies, we could also watch a movie, or go fishing at the lake nearby
+
+Let me know your date soon and talk to me more questions you have
+
+Best wish
+
+Nguyen VU
+
+## Chấm ver 2 (05/12/2026)
+
+| Tiêu chí | Ver 1 | Ver 2 |
+|---|---|---|
+| Task fulfilment | 5 | 7 |
+| Organisation | 5 | 6.5 |
+| Vocabulary | 4.5 | 6 |
+| Grammar | 4 | 5.5 |
+| **Ước tính** | **~4.5** | **~6 (B2 thấp)** |
+
+**Tiến bộ:**
+- Đúng văn phong thân mật (Hi Tom / Best wishes), mở bài đúng trọng tâm.
+- Trả lời rõ cả 3 ý. Ý 2 có lý do tốt và là ý của bạn: tiết kiệm tiền khách sạn, cùng nấu ăn.
+- Bỏ được First / Second / Finally, mỗi đoạn mở bằng câu chủ đề.
+
+**Cần lưu ý:**
+- Nhiều câu chép gần nguyên bản sửa ver 1. Phần chép thì đúng, còn **câu bạn tự viết thêm vẫn còn lỗi** (bảng dưới). Lần sau hãy tự diễn đạt lại để luyện thật.
+- Ý 3 đề hỏi hoạt động **trong khu phố (neighbourhood)**. AEON Mall và District 1 hơi xa ý, nên chọn chỗ gần nhà.
+- Thiếu dấu chấm cuối 3 đoạn.
+
+**Lỗi trong phần bạn tự viết**
+
+| Sai | Sửa | Vì sao |
+|---|---|---|
+| exactly fit to me | it suits me perfectly | "fit" dùng cho kích cỡ; hợp sở thích dùng "suit" |
+| bigger and brighter, more quietly than | bigger, brighter and quieter than | so sánh tính từ, không dùng trạng từ "quietly" |
+| small and so noise | small and very noisy | cần tính từ "noisy", không dùng danh từ "noise" |
+| I have joined the new fresh air ... more relaxingly | I enjoy the fresh air, which helps me relax | "join" dùng cho người/nhóm, không dùng cho không khí |
+| Of course, you could stay | Of course you can stay | "could" nghe như chưa chắc; đồng ý thì dùng "can" |
+| My new apartment have | My new apartment has | chủ ngữ số ít → has |
+| so comfort to you | very comfortable for you | cần tính từ "comfortable"; "for you" |
+| reduct expensive and save money instead rent room in hotel | you can save money instead of renting a hotel room | "instead of + V-ing"; "reduct" không có |
+| There're a lot of thing | There are lots of things | viết đủ trong bài thi; danh từ số nhiều |
+| to the AEON Mall to shoping | to AEON Mall to go shopping | "go shopping"; chính tả "shopping" |
+| Now a new thing ... it run and walk together in near park | We could also go jogging in the park nearby | câu thiếu cấu trúc; "nearby" đứng sau danh từ |
+| talk to me more questions you have | feel free to ask me any questions | "ask questions", không dùng "talk questions" |
+| Best wish | Best wishes | cụm cố định, số nhiều |
+
+**Bản nâng cấp ver 2 (giữ ý mới của bạn)**
+
+Hi Tom,
+
+Thanks for your email. It was great to hear from you, and I'm so excited that you're coming to Vietnam next month!
+
+My new apartment is really lovely, and it suits me perfectly. It's much bigger, brighter and quieter than my old one, which was small and very noisy. I've also bought some new furniture, including a desk, a more comfortable chair and a new computer, so I can now work far more productively. After work, I love relaxing on the balcony, where the fresh air helps me unwind and come up with new ideas.
+
+Of course you can stay with me! I have a spare room, so you'll have your own space to rest and work. Staying with me will also save you a lot of money on hotels. Better still, we can cook Vietnamese dishes together, and you can tell me all about life in your country.
+
+There's plenty to do around my neighbourhood. In the morning, we could go jogging in the park nearby, and in the evening we could try some delicious street food at the night market just round the corner. If you fancy something more relaxing, there's a small cinema and a lake where we could go fishing.
+
+Let me know your dates soon, and feel free to ask me any questions.
+
+Best wishes,
+Nguyen Vu
 
 
 
