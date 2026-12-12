@@ -121,6 +121,37 @@ Let me know your dates soon, and feel free to ask me any questions.
 Best wishes,
 Nguyen Vu
 
+## Ver 3: sửa ít nhất từ ver 2 (12/12/2026)
+
+Giữ câu và ý của bạn, chỉ sửa lỗi. Bỏ AEON Mall và District 1 vì đề hỏi hoạt động trong khu phố.
+
+Hi Tom,
+
+Thanks for your email. It was great to hear from you, and I'm so excited that you're coming to Vietnam next month.
+
+My new apartment is really nice, and it suits me perfectly. It's much bigger, brighter and quieter than my old one, which was small and very noisy. I've also bought some new furniture, such as a new desk, a larger chair and a new PC, so now I can work more comfortably and productively. After work, I enjoy the fresh air, which helps me relax and come up with new ideas.
+
+Of course you can stay with me! My new apartment has more room for us. I have a spare room, which will be very comfortable for you, and you'll have your own space to work. You can also save money instead of renting a hotel room. It'll be a great chance for us to catch up and cook together, and you can tell me all about your country.
+
+There are lots of things we can do together in my neighbourhood. I can take you to the Ho Chi Minh City Museum, and in the evening we can try some street food at the night market near my place. We could also go jogging in the park nearby. If you like movies, we could watch one together, or we could go fishing at the lake.
+
+Let me know your dates soon, and feel free to ask me any questions.
+
+Best wishes,
+Nguyen Vu
+
+**Động từ đã sửa**
+
+| Ver 2 | Ver 3 | Vì sao |
+|---|---|---|
+| exactly fit to me | suits me perfectly | hợp sở thích dùng "suit" |
+| I have joined the new fresh air | I enjoy the fresh air | thói quen dùng hiện tại đơn; "join" chỉ dùng cho người/nhóm |
+| you could stay | you can stay | đồng ý chắc chắn dùng "can" |
+| My new apartment have | My new apartment has | chủ ngữ số ít |
+| reduct expensive and save money instead rent | save money instead of renting | "instead of + V-ing" |
+| to the AEON Mall to shoping | (bỏ) | xa khu phố; nhớ cụm "go shopping" |
+| it run and walk together | We could also go jogging | gợi ý dùng "could + V"; "go + V-ing" cho hoạt động |
+| talk to me more questions | feel free to ask me any questions | "ask questions" |
 
 
 ## Dàn ý
