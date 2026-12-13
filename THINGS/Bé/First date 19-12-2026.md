@@ -33,11 +33,11 @@ Vài mẹo:
 
 - Hỏi bé trước một hai ngày, ví dụ "Ăn ốc nha e?", và để bé chọn giữa hai quán. Bé biết mình muốn gì.
 - Xem quán hoặc đặt bàn trước, tối thứ Bảy quán ốc đông.
-- Quán có chân gà sốt Thái thì gọi luôn một dĩa, khỏi hỏi. Đó là món ruột của bé.
+- Quán có chân gà thì gọi luôn một dĩa, khỏi hỏi. Đó là món ruột của bé.
 
 ## Uống gì, đi đâu sau bữa ăn
 
-- Trà sen củ năng hoặc trà sen vàng, size M, ít ngọt. Đây là ly anh còn nợ bé từ câu "Trà sen củ năng của e đâu". Trả đúng buổi này thì bé biết anh còn nhớ.
+- Trà sen củ năng hoặc trà sen vàng, size M, ít ngọt. Bé từng hỏi "Trà sen củ năng của e đâu" khi thấy danh sách nước không có món mình thích. Mua đúng món này thì bé biết anh nhớ.
 - Hoặc nước dừa, chè ít ngọt (chè khoai môn, chè bưởi).
 - Đi dạo chỗ có cây, có hoa, bờ sông hay công viên, vì bé thích hoa lá cây cỏ.
 

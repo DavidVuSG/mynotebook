@@ -1,6 +1,6 @@
 ---
 name: Phân tích Bé
-description: Phân tích khách quan về bé, có mức độ chắc chắn cho từng nhận định, cập nhật 13/12/2026
+description: Phân tích khách quan về bé, có mức độ chắc chắn cho từng nhận định, cập nhật 13/12/2026 (lần 2)
 ---
 
 # Phân tích Bé
@@ -34,7 +34,9 @@ Hiện mới có ba ngày tin nhắn (11 đến 13/12/2026), và chỉ những �
 | Có trách nhiệm với công việc | 🟡 | Một lần: soạn giấy tờ, mang xuống trường lúc gần 5h |
 | Rộng rãi với người tử tế, cứng với người trịch thượng | 🟡 | Một lần, vụ hiệu trưởng, và là lời bé kể về mình |
 | Hài hước, biết tự giễu | 🟡 | Một lần: vụ anh Khiêm 20k |
-| Dứt khoát, biết mình muốn gì | 🟡 | Trò chơi món ăn: bé tự sửa danh sách, tự kết thúc |
+| Dứt khoát, biết mình muốn gì | 🟢 | Trò chơi món ăn: gạch ❌ thẳng, tự sửa danh sách, tự kết thúc. Thấy nhiều lần trong cùng một đoạn |
+| Hay tự kể mình đang làm gì | 🟡 | Hội nghị, phụ bếp cho Hương: bé tự kể, anh không hỏi |
+| Dễ bị ảnh hưởng bởi người xung quanh trong chuyện ăn uống | 🔴 | Một lần: hạn chế nước mía vì đồng nghiệp Marketing không cho uống |
 | Thấy anh đáng tin nên kể nhiều | 🔴 | Bé kể nhiều chuyện trong ba ngày, nhưng có thể bé vốn hay kể, hoặc đang trong giai đoạn làm quen |
 
 ## 3. Mức độ quan tâm của bé dành cho anh
@@ -45,14 +47,15 @@ Dấu hiệu tích cực (🟡):
 
 - Bé tự kể chuyện công việc và chuyện riêng.
 - Bé chơi trò món ăn tới cuối, còn sửa danh sách giùm anh.
-- Bé giỡn đòi trà sen.
+- Bé gửi sticker hôn gió sau "Thích ốc", và sticker "WOW~" khi anh hứa bữa sau mua nước ép.
+- Bé khen kiểu giỡn: "Chắc biết ăn á a".
 - Có hẹn 19/12. Anh ghi là "bé hẹn", nhưng chưa rõ ai rủ trước.
 
 Chưa đủ dữ liệu (🔴):
 
 - Bé xem buổi 19/12 là hẹn hò hay đi chơi bạn bè?
 - Ai thường nhắn trước? Bé trả lời nhanh hay chậm?
-- Bé có hỏi han lại anh không, hay chủ yếu kể chuyện mình?
+- Bé có hỏi han lại anh không, hay chủ yếu kể chuyện mình? Trong đoạn ngày 13/12, bé không hỏi lại gì về anh, nhưng đó là trò chơi do anh dẫn nên chưa tính.
 
 Muốn trả lời mấy câu này cần tin nhắn cả hai chiều, có giờ gửi, trong nhiều ngày. Với dữ liệu hiện có thì chưa nói được bé thích anh hay chưa.
 
@@ -60,8 +63,8 @@ Muốn trả lời mấy câu này cần tin nhắn cả hai chiều, có giờ 
 
 Mấy quy luật dưới đây giúp đoán một món mới bé có thích hay không:
 
-1. Đồ béo kiểu sữa, kem thì bé không hợp: phô mai, trà sữa, matcha latte, oolong sữa, sữa tươi trân châu đều bị gạch. Sữa chua và bánh flan thì được, vì nhẹ.
-2. Bé không ưa đồ chiên nhiều dầu: bánh xèo, bột chiên, khoai tây chiên, cơm chiên cá mặn đều bị gạch. Bé chọn bánh căn (nướng khuôn) thay vì bánh khọt (chiên). Món luộc, hấp, nướng, kho, canh là an toàn.
+1. 🟡 Đồ béo kiểu sữa, kem thì bé không hợp. Chắc chắn: phô mai ("Đừng có phô mai" kèm sticker NO), matcha latte (❌). Chưa chắc: oolong sữa, sữa tươi trân châu (bé không gạch, chỉ lảng sang chuyện khác). Sữa chua và bánh flan thì được.
+2. 🟡 Bé không ưa đồ chiên nhiều dầu: bánh xèo, bột chiên, khoai tây chiên, cơm chiên cá mặn đều bị gạch, và bé chọn bánh căn thay vì bánh khọt. Ngoại lệ: bé chọn cá viên. Món luộc, hấp, nướng, kho, canh là chắc ăn nhất.
 3. Bé chuộng vị thanh, ít ngọt: nước ép không đường, chè ít ngọt, trái cây, nước dừa.
 4. Gu miền Tây, cơm nhà, hải sản: cá lóc kho, canh chua, hủ tiếu Sa Đéc, ốc, ghẹ, cua, mực.
 5. Bé uống được cà phê và trà đậm. Bé gạch trà sữa, matcha vì sữa và vị ngọt béo, còn trà thì bé uống được.
@@ -69,13 +72,15 @@ Mấy quy luật dưới đây giúp đoán một món mới bé có thích hay 
 Hai chỗ nhìn qua thì như mâu thuẫn:
 
 - Cá lóc kho bé thích "ngọt chút", còn chè và nước uống thì ít ngọt. Có lẽ món mặn nêm ngọt kiểu miền Tây thì bé thích, đồ ngọt và nước thì bé giảm đường.
-- Bé không thích đồ Thái mà món ruột lại là chân gà sốt Thái. Coi chân gà là ngoại lệ, đừng suy ra bé thích món Thái khác.
+- Bé nói "hông hợp với khẩu vị Thái Hàn Nhật" mà lại mê chân gà. Đọc nguyên văn thì bé reo "Á chân gà", không nhắc tới sốt Thái. Bé thích chân gà, còn sốt Thái thì chưa chắc.
 
 ## 5. Những điểm nên hỏi lại
 
 - Màu sắc. Câu "Như hong thích màu đen, màu trắng và vàng" hiểu được hai cách: không thích cả ba màu, hoặc không thích đen nhưng thích trắng và vàng. Cần biết trước khi mua quà, mua hoa. Có thể hỏi kiểu: "Hoa trắng hay hoa vàng đẹp hơn ta?"
 - Trà sen vàng và trà sen củ năng là hai món hay một? Món nào bé ghiền hơn, bé hay mua ở quán nào?
-- Bé đang hạn chế nước mía, đồ ngọt vì sức khỏe hay vì giữ dáng? Biết rồi thì khỏi vô tình rủ bé uống.
+- ~~Bé hạn chế nước mía vì sức khỏe hay giữ dáng?~~ Đã rõ ngày 13/12: vì đồng nghiệp bên Marketing không cho uống từ lúc làm sự kiện.
+- Bò nhúng giấm (Hương nấu): bé có thích không? Anh hỏi rồi, bé mới gửi sticker.
+- Ếch, lươn: bé thích hay không? Bé chỉ nói "Má ơi".
 - "Thích hoa lá cây cỏ" là thích hoa tươi, cây trồng chậu, hay thích đi chỗ có cây như vườn, cánh đồng?
 
 ## 6. Cách nói chuyện
@@ -84,7 +89,7 @@ Hai chỗ nhìn qua thì như mâu thuẫn:
 2. Bé kể chuyện vui thì giỡn lại nhanh, ngắn, tự nhiên.
 3. Bé ít nói thì hỏi nhẹ một lần thôi, đừng hỏi dồn "sao vậy, sao vậy". Kể chuyện mắc cười hoặc mua trà sen tới cũng được.
 4. Đừng than phiền, kể chuyện buồn lúc bé đang không vui. Bé đã dặn.
-5. Bé nói dừng là dừng.
+5. Bé nói dừng là dừng. (🟢 Ngày 13/12 bé đã kết thúc "chương trình ẩm thực", anh vẫn hỏi thêm tráng miệng, bé trả lời cho xong rồi "No rồi ạ".)
 6. Thật lòng, đừng làm màu. (🟡 Suy ra từ vụ hiệu trưởng: bé phản ứng mạnh với thái độ trịch thượng.)
 7. Nhớ chi tiết bé kể: tên đồng nghiệp, chuyện ở trường, ở công ty. Vài hôm sau hỏi lại "vụ ở trường xong chưa e?" để bé thấy anh có để ý.
 

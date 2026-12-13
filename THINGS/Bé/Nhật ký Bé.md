@@ -20,13 +20,48 @@ Mỗi lần biết thêm điều gì, ghi một dòng có ngày. Mẫu:
 - Chiều bé bị hiệu trưởng gọi gấp, soạn giấy tờ rồi mang xuống trường lúc gần 5h. Nhớ hỏi lại chuyện ở trường xong chưa.
 - Kể vụ khen anh Khiêm lấy 20k, bé tự giễu "vừa hèn vừa xạo".
 - Bé có đi hội nghị, phụ bếp cho bạn.
-- Bé đòi "Trà sen củ năng của e đâu", vậy là anh còn nợ bé một ly.
+- Bé hỏi "Trà sen củ năng của e đâu". Đọc bản dán ngày 13/12 thì đây là câu trả lời cho danh sách "Oolong sữa, trà vải lài, sữa tươi trân châu": bé hỏi sao món mình thích không có trong danh sách. Bé không đòi anh mua.
 - Bé hẹn first date 19h30 thứ Bảy 19/12/2026. Chưa rõ ai rủ trước, ai chốt giờ, nên ghi lại để phân tích. Xem [[First date 19-12-2026]].
+
+## 13-12-2026: tin nhắn trò chọn món ăn
+
+Bản dán chưa có giờ gửi. Nội dung trùng phần lớn với ghi chép 11 đến 13/12, nhưng đọc nguyên văn thì thấy thêm mấy điều:
+
+Điều mới:
+
+- Bé hạn chế nước mía vì "từ lúc làm sự kiện mấy bạn bên Marketing k cho uống". Lý do đến từ đồng nghiệp, không phải chuyện sức khỏe hay giữ dáng như anh đoán.
+- Bé làm mảng sự kiện, có đồng nghiệp bên Marketing. Bé đi hội nghị của hội cựu chiến binh.
+- Bạn nấu ăn cho bé tên Hương. Hôm đó có bò nhúng giấm, tôm luộc, cuốn bánh tráng. Anh hỏi bé thích món đó không, bé gửi sticker, chưa trả lời rõ.
+- Hủ tiếu thường bé chỉ thấy "cũng được được". Bé thật sự thích hủ tiếu Sa Đéc (🥰).
+- Bé chọn cá viên. Cá viên thường là đồ chiên, nên quy luật "không ưa đồ chiên" có ngoại lệ.
+- Với cá bông lau, bé nói "e chưa biết", tức chưa biết đó là cá gì.
+- Nghêu nướng mỡ hành: bé hỏi "Có nướng mỡ hành luôn hả ta", "E chưa thấy". Anh có nói biết một quán ở Mỹ Tho.
+- Đọc danh sách ếch, lươn, bé nói "Má ơi, ảnh còn miền Tây hơn tui". Câu này không cho biết bé thích hay không thích ếch, lươn.
+
+Sửa lại cho đúng:
+
+- Chân gà: bé phản ứng "Á chân gà" với danh sách "Chân gà sốt thái, xoài lắc, gà viên sốt hàn". Bé hào hứng với chân gà, nhưng không nói gì về sốt Thái.
+- Oolong sữa, trà vải lài, sữa tươi trân châu: bé không gạch ❌ mà lảng sang "e thích hầu hết các loại trái cây" và trà sen củ năng. Có thể là không thích, nhưng chưa chắc.
+- Đồ Âu, Mỹ: bé chỉ nói "hông hợp với khẩu vị Thái Hàn Nhật". Chuyện không thích đồ Âu là suy ra từ việc bé gạch ❌ mì Ý, khoai tây chiên, Sprite.
+- Trà sen củ năng: không phải "nợ" (xem mục 11 đến 13/12 ở trên).
+
+Cách anh nói chuyện, nhìn khách quan:
+
+- Bé nói "Bội thực rồi đó. Mình kết thúc chương trình ẩm thực tại đây", anh vẫn hỏi tiếp món tráng miệng. Bé trả lời cho xong ("Rau câu nha", "Rồi xong", "No rồi ạ"). Lần sau bé nói dừng thì dừng.
+- Trong đoạn này gần như chỉ anh hỏi, bé trả lời. Bé không hỏi lại gì về anh. Vì đây là trò chơi do anh dẫn nên chưa kết luận được gì, nhưng nên để ý ở những đoạn khác.
+
+Dấu hiệu tích cực (🟡):
+
+- Bé gửi sticker hôn gió ngay sau "Thích ốc", và sticker "WOW~" khi anh nói "Bữa sau bé sẽ đc ún nước ép".
+- Bé tự kể đang làm gì dù anh không hỏi ("E đi hội nghị...", "Hương đang nấu, e làm phụ bếp").
+- Bé nói "Chắc biết ăn á a" về một bài anh gửi, giọng giỡn mà khen.
+- Bé tự sửa danh sách ốc giùm anh, anh xác nhận thì bé nói "Chính xác luôn".
 
 ## Việc cần làm
 
 - [ ] First date 19h30 ngày 19/12, làm theo checklist trong [[First date 19-12-2026]]
-- [ ] Mua trà sen củ năng (size M, ít ngọt) để trả nợ trong buổi first date
+- [ ] Mua trà sen củ năng (size M, ít ngọt) trong buổi first date. Bé thích món này, dù bé không đòi
 - [ ] Hỏi bé thích hoa màu gì (xem mục 5 trong [[Phân tích Bé]])
-- [ ] Rủ đi ăn nghêu nướng mỡ hành
+- [ ] Rủ đi ăn nghêu nướng mỡ hành (anh biết quán ở Mỹ Tho)
+- [ ] Lần sau dán tin nhắn nhớ giữ giờ gửi và ghi ngày nhắn
 - [ ] Chuẩn bị sinh nhật 29/01/2027
