@@ -43,7 +43,7 @@ Lấy từ gu của bé trong [[Bé]]:
 
 ## Quà nhỏ (không bắt buộc)
 
-Buổi đầu không cần quà lớn. Nếu muốn: **một bông hoa hoặc chậu cây nhỏ xíu**. **Hỏi màu trước**, vì câu "hong thích màu đen, màu trắng và vàng" chưa rõ nghĩa (xem [[Phân tích Bé]] mục 4). Chưa hỏi được thì chọn hồng hoặc tím cho an toàn, hoặc mua cây xanh mini.
+Buổi đầu không cần quà lớn. Nếu muốn: **một bông hoa hoặc chậu cây nhỏ xíu**. **Hỏi màu trước**, vì câu "hong thích màu đen, màu trắng và vàng" chưa rõ nghĩa (xem [[Phân tích Bé]] mục 5). Chưa hỏi được thì chọn hồng hoặc tím cho an toàn, hoặc mua cây xanh mini.
 
 ## Nói chuyện gì
 
