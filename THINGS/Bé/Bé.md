@@ -1,6 +1,8 @@
 > [!info] Folder theo dõi Bé
 > - [[Phân tích Bé]]: tổng hợp tính cách, gu, điểm cần hỏi lại, gợi ý quà và hẹn hò
 > - [[Nhật ký Bé]]: ghi điều mới biết về bé, kèm ngày
+> - [[Tin nhắn hằng ngày]]: dán tin nhắn vào đây để Claude phân tích
+> - [[First date 19-12-2026]]: kế hoạch first date 19h30 thứ Bảy 19/12
 >
 > File này là ghi chép gốc. Điều mới biết thì ghi vào Nhật ký trước, đủ chắc rồi chép lên đây.
 

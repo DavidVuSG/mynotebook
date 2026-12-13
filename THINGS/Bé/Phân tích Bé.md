@@ -80,9 +80,10 @@ Bé ngủ 23h, dậy 7h. Nhắn tin quan trọng trước 22h30. Sau 23h đừng
 
 ## 8. Ngày cần nhớ
 
+- **First date: 19h30 thứ Bảy 19/12/2026** (bé hẹn). Kế hoạch: [[First date 19-12-2026]].
 - **Sinh nhật: 29/01**. Lần tới 29/01/2027 (tròn 25 tuổi). Chuẩn bị từ giữa tháng 1.
 - Sinh trước Tết Nhâm Ngọ 2002 nên tính âm lịch là tuổi Tân Tỵ, mệnh Kim, khớp với ghi chép.
 
 ## 9. Cập nhật file này
 
-Thêm quan sát mới vào [[Nhật ký Bé]]. Khi một điều lặp lại 2–3 lần thì đưa vào [[Bé]] và sửa phân tích ở đây.
+Dán tin nhắn vào [[Tin nhắn hằng ngày]]; Claude ghi quan sát mới vào [[Nhật ký Bé]]. Khi một điều lặp lại 2–3 lần thì đưa vào [[Bé]] và sửa phân tích ở đây.

@@ -21,10 +21,12 @@ Mỗi lần biết thêm điều gì, ghi một dòng có ngày. Mẫu:
 - Vụ khen anh Khiêm lấy 20k: bé tự giễu "vừa hèn vừa xạo".
 - Bé có đi hội nghị, phụ bếp cho bạn.
 - Đòi "Trà sen củ năng của e đâu" → còn nợ bé một ly.
+- **Bé hẹn first date 19h30 thứ Bảy 19/12/2026.** Bé là người chủ động chốt giờ: dấu hiệu tốt. Xem [[First date 19-12-2026]].
 
 ## Việc cần làm
 
-- [ ] Mua trà sen củ năng (size M, ít ngọt)
+- [ ] First date 19/12 19h30: làm theo checklist trong [[First date 19-12-2026]]
+- [ ] Mua trà sen củ năng (size M, ít ngọt), trả nợ trong buổi first date
 - [ ] Hỏi bé thích hoa màu gì (xem mục 4 trong [[Phân tích Bé]])
 - [ ] Rủ đi ăn nghêu nướng mỡ hành
 - [ ] Chuẩn bị sinh nhật 29/01/2027
