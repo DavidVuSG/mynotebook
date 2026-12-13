@@ -31,3 +31,102 @@ E: [sticker]
 
 <!-- Dán tin nhắn mới bên dưới dòng này -->
 
+**You:** Bắp xào , bắp luộc
+**Đặng Thị Huỳnh ...:** Bắp mỹ luộc
+**You:** Xúc xích, bánh tráng trộn
+**Đặng Thị Huỳnh ...:** Bánh tráng trộn
+**You:** Trà đào, matcha latte
+**Đặng Thị Huỳnh ...:** ❌❌
+**You:** *(photo: night plaza/building with pink lighting and palm trees)*
+
+**Đặng Thị Huỳnh ...:** Hủ tiếu cũng được được
+**Đặng Thị Huỳnh ...:** Bánh xèo k thích
+**Đặng Thị Huỳnh ...:** Bò bía chưa ăn
+**You:** Ốc, bột chiên, há cảo, chè
+**Đặng Thị Huỳnh ...:** Thích ốc
+**Đặng Thị Huỳnh ...:** *(sticker: cute white/brown cartoon bear/panda blowing a kiss)*
+**Đặng Thị Huỳnh ...:** Chè thì đừng ngọt quá
+**Đặng Thị Huỳnh ...:** Hai cái kia thì k
+**You:** xá xíu trứng... có viên trứng... xá... *(cut off)*
+
+**Đặng Thị Huỳnh ...:** Cá viên
+**You:** Mì cay, nước mía, nước ép dưa hấu
+**Đặng Thị Huỳnh ...:** Ép thơm k đường nha 😆
+**You:** Chân gà sốt thái, xoài lắc. Gà viên sốt hàn
+**Đặng Thị Huỳnh ...:** Nước mía cũng thích mà từ lúc làm sự kiện mấy bạn bên Marketing k cho uống
+**Đặng Thị Huỳnh ...:** Nên cũng hạn chế
+**Đặng Thị Huỳnh ...** *(replying to **You:** "Chân gà sốt thái, xoài lắc. Gà viên sốt hàn")*: Á chân gà
+
+**You:** Mì ý thịt bằm, khoai tây chiên, nước Sprite
+**Đặng Thị Huỳnh ...:** ❌❌❌
+**You:** OOlong sữa, trà vải lài, sữa tươi trân châu
+**Đặng Thị Huỳnh ...:** Tóm lại e thích hầu hết các loại trái cây
+**Đặng Thị Huỳnh ...** *(replying to **You:** "OOlong sữa, trà vải lài, sữa tươi trân châu")*: Trà sen củ năng của e đâu
+**Đặng Thị Huỳnh ...:** Nước dừa, nước cam, nha đam và nước ép thơm k đường
+**Đặng Thị Huỳnh ...:** `Đặng Thị Huỳnh Như: Trà sen củ năng` *(cut off)*
+
+**Đặng Thị Huỳnh ...:** E đi hội nghị hội cựu chiến binh nè
+**Đặng Thị Huỳnh ...:** Hủ tiếu Sa Đéc, bánh canh ghẹ
+**Đặng Thị Huỳnh ...:** 🥰🥰🥰
+**Đặng Thị Huỳnh ...:** lẩu cá linh bông điên điển, bún cá Châu Đốc
+**Đặng Thị Huỳnh ...:** 2 cái này e chưa ăn
+**You:** Cá lóc kho tộ, canh chua cá bông lau, cơm chiên cá mặn, sườn non rim
+**Đặng Thị Huỳnh ...:** Á mừng quá quay lại với cơm nhà rồi
+**Đặng Thị Huỳnh ...:** Cá bông lau e chưa biết
+
+**Đặng Thị Huỳnh ...:** Cá lóc kho thích lắm
+**Đặng Thị Huỳnh ...:** Sườn non rim cũng ngon luôn
+**Đặng Thị Huỳnh ...:** Không có ăn cũng k có thích cơm chiên cá mặn
+**Đặng Thị Huỳnh ...** *(replying to **You:** `[Post]`)*: Chắc biết ăn á a
+**You:** Ốc len xào dừa, ốc hương rang muối, nghêu hấp Thái, sò điệp nướng mỡ hành
+**You** *(replying to **Đặng Thị Huỳnh Như:** "Nước dừa, nước cam, nha đam và nước ép thơm k đường")*: Bữa sau bé sẽ đc ún nước ép
+**Đặng Thị Huỳnh ...:** *(sticker: "WOW~" with bunny/cat ears)*
+
+**Đặng Thị Huỳnh ...** *(replying to **You:** "Ốc len xào dừa, ốc hương rang muối, nghêu hấp Thái, sò đ...")*: A hỏi e ốc hương trứng muối, gỏi ốc giác, mực xào sa tế, cua rang me, ghẹ hấp và tôm nướng ik
+**Đặng Thị Huỳnh ...:** 😅😅😅
+**You:** Vậy ốc đó bé thích , anh đã ghi nhớ
+**Đặng Thị Huỳnh ...:** Chính xác luôn
+**You:** Thịt kho trứng, cá kho tiêu, canh chua cá lóc, rau muống xào tỏi
+
+**Đặng Thị Huỳnh ...:** Mình hông hợp với khẩu vị Thái Hàn Nhật gì cả
+**Đặng Thị Huỳnh ...** *(replying to **You:** "Bánh flan, bánh bò thốt nốt, bánh da lợn, bánh su kem")*: Thích hết luôn
+**Đặng Thị Huỳnh ...:** Su kem thì thích ít hơn một chút
+**You:** bánh khọt, bánh căn Dalat
+**Đặng Thị Huỳnh ...:** Bánh căn 🥰
+**You:** Chè chuối, chè bà ba, chè trôi nước, chè khoai môn
+**You:** Chè bưởi
+**Đặng Thị Huỳnh ...:** Khoai môn và bưởi 😘
+
+**You:** Hủ tiếu Mỹ Tho, nghêu nướng mỡ hành, cháo nghêu, khô cá đù
+**Đặng Thị Huỳnh ...:** Có nướng mỡ hành luôn hả ta
+**You:** Anh biết quán ở mỹ tho
+**Đặng Thị Huỳnh ...:** E chưa thấy
+**You:** Ếch xào lăn, lươn um lá nhàu, cháo lươn, lươn nướng lá lốt
+**You:** *(video thumbnail: "MỸ THO - HÀU BO BO")*
+
+**Đặng Thị Huỳnh ...** *(replying to **You:** "Ếch xào lăn, lươn um lá nhàu, cháo lươn, lươn nướng lá lốt")*: Má ơi
+**Đặng Thị Huỳnh ...:** Ảnh còn miền Tây hơn tui
+**You:** Bánh tráng cuốn thịt luộc, tôm nướng, thịt bò phô mai nướng áp chảo
+**Đặng Thị Huỳnh ...:** Đừng có phô mai
+**Đặng Thị Huỳnh ...:** *(sticker: white cat holding a "NO" sign)*
+**You:** Thịt nướng BBQ ,nem nướng Ninh Hoà, rau đắng luộc
+
+**Đặng Thị Huỳnh ...:** Bội thực rồi đó
+**Đặng Thị Huỳnh ...:** Mình kết thúc chương trình ẩm thực tại đây
+**You:** Tráng miệng nha
+**You:** Bánh lọt nước cốt dừa, chè đậu trắng, bánh đúc lá dứa, rau câu dừa
+**Đặng Thị Huỳnh ...:** Rau câu nha
+**Đặng Thị Huỳnh ...:** Rồi xong
+**Đặng Thị Huỳnh ...:** No rồi ạ
+**You:** Anh ghi nhớ rùi nè bé
+
+**Đặng Thị Huỳnh ...:** Hương đang nấu
+**Đặng Thị Huỳnh ...:** E làm phụ bếp 😆
+**You:** Nấu cho bé ăn món gì â
+**Đặng Thị Huỳnh ...:** Bò nhúng giấm
+**Đặng Thị Huỳnh ...:** Tôm luộc
+**Đặng Thị Huỳnh ...:** Cuốn bánh tráng
+**You** *(replying to **Đặng Thị Huỳnh Như:** "Bò nhúng giấm")*: Bé thích món nì hẻ
+**Đặng Thị Huỳnh ...:** *(sticker: cute white cat sitting)*
+
+
