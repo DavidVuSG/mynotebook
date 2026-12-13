@@ -7,18 +7,13 @@ description: Dán tin nhắn với bé theo ngày để Claude đọc, phân tí
 
 ## Cách dùng
 
-1. Dán tin nhắn trong ngày vào **cuối file**, dưới một tiêu đề ngày mới (`## DD-MM-YYYY`).
-2. Không cần dọn định dạng. Ghi rõ ai nói là được, ví dụ `A:` (anh) / `E:` (bé). Có sticker, ảnh thì ghi `[sticker]`, `[ảnh: ...]`.
-3. Dán **cả hai chiều** và **cả đoạn nhạt, đoạn hiểu lầm**, không chỉ đoạn vui. Có **giờ gửi** thì giữ lại: ai nhắn trước, trả lời nhanh hay chậm là dữ liệu quan trọng.
+1. Dán tin nhắn trong ngày vào cuối file, dưới một tiêu đề ngày mới (`## DD-MM-YYYY`).
+2. Không cần dọn định dạng. Chỉ cần ghi rõ ai nói, ví dụ `A:` là anh, `E:` là bé. Có sticker, ảnh thì ghi `[sticker]`, `[ảnh: ...]`.
+3. Dán tin nhắn cả hai chiều, cả đoạn nhạt và đoạn hiểu lầm chứ đừng chỉ chọn đoạn vui. Có giờ gửi thì giữ lại, vì ai nhắn trước và trả lời nhanh hay chậm cũng nói lên nhiều điều.
 4. Ghi thêm bối cảnh nếu có (bé đang ở đâu, chuyện gì xảy ra trước đó).
 5. Push lên rồi nhắn Claude: "check tin nhắn".
 
-Claude sẽ phân tích **khách quan**: chỉ coi lời và hành động của bé là bằng chứng, nhận xét của anh chỉ là bối cảnh. Mỗi nhận định ghi mức 🟢/🟡/🔴 (xem mục 0 trong [[Phân tích Bé]]). Kết quả có thể không như anh mong.
-
-Claude sẽ:
-- Ghi điều mới biết vào [[Nhật ký Bé]]
-- Cập nhật [[Phân tích Bé]] khi thấy quy luật mới hoặc điều cũ bị sai
-- Đánh dấu `✅ Đã phân tích` dưới ngày đã đọc
+Claude chỉ lấy lời và hành động của bé làm bằng chứng, còn nhận xét của anh là bối cảnh. Mỗi nhận định có mức 🟢, 🟡 hoặc 🔴 (xem mục 0 trong [[Phân tích Bé]]), và kết quả có thể không như anh mong. Đọc xong, Claude ghi điều mới vào [[Nhật ký Bé]], sửa [[Phân tích Bé]] khi thấy quy luật mới hoặc điều cũ sai, rồi đánh dấu `✅ Đã phân tích` dưới ngày đó.
 
 ## Mẫu
 

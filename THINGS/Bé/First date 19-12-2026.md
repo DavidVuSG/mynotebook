@@ -7,86 +7,79 @@ description: Kế hoạch first date với bé, 19h30 thứ Bảy 19/12/2026, d�
 
 ## Khung giờ
 
-Bé ngủ lúc 23h, nên buổi hẹn nên gói trong khoảng 2,5 tiếng.
+Bé ngủ lúc 23h, nên gói buổi hẹn trong khoảng hai tiếng rưỡi.
 
 | Giờ | Việc |
 |---|---|
-| 19h15 | Có mặt trước. Bé không phải đứng chờ |
-| 19h30 | Gặp, đi ăn (khoảng 1 tiếng) |
-| ~20h40 | Đi dạo / uống nước chỗ thoáng, có cây (khoảng 1 tiếng) |
-| ~21h45 | Đưa bé về, hoặc bé tự về an toàn |
-| ~22h15 | Nhắn "về tới chưa e". Không nhắn dài, để bé nghỉ |
+| 19h15 | Có mặt trước để bé không phải chờ |
+| 19h30 | Gặp nhau, đi ăn, khoảng một tiếng |
+| Khoảng 20h40 | Đi dạo hoặc uống nước ở chỗ thoáng, có cây, khoảng một tiếng |
+| Khoảng 21h45 | Đưa bé về, hoặc chắc chắn bé về an toàn |
+| Khoảng 22h15 | Nhắn "về tới chưa e", ngắn thôi để bé nghỉ |
 
-Kết thúc lúc bé còn vui, đừng kéo tới khi bé mệt. Buổi đầu ngắn mà vui tốt hơn dài mà đuối.
+Nên về lúc bé còn đang vui, đừng kéo tới lúc bé mệt.
 
 ## Chọn chỗ ăn
 
-Lấy từ gu của bé trong [[Bé]]:
+Theo gu của bé trong [[Bé]], ưu tiên từ trên xuống:
 
-**Nên (ưu tiên từ trên xuống):**
-1. Quán ốc: ốc hương trứng muối, gỏi ốc giác. "Thích nhất" của bé, không khí thoải mái, vừa ăn vừa nói chuyện được. Gọi thêm nghêu nướng mỡ hành nếu có (bé chưa thử, đang tò mò). Đây là lựa chọn mạnh nhất.
+1. Quán ốc: ốc hương trứng muối, gỏi ốc giác. Ốc là món bé thích nhất, quán ốc lại thoải mái, vừa ăn vừa nói chuyện được. Quán có nghêu nướng mỡ hành thì gọi thêm, bé đang tò mò món này.
 2. Quán hải sản bình dân: ghẹ hấp, cua rang me, mực xào sa tế, tôm nướng.
-3. Hủ tiếu Sa Đéc / bánh canh ghẹ: an toàn, nhẹ nhàng.
+3. Hủ tiếu Sa Đéc hoặc bánh canh ghẹ, nhẹ nhàng mà chắc ăn.
 
-**Tránh:** nhà hàng Âu, Nhật, Hàn, Thái; buffet nướng nhiều dầu mỡ; quán trà sữa. Đừng chọn chỗ quá sang hay phải ngồi nghiêm túc. Bé sống mộc, thích thật, ghét làm màu.
+Nên tránh nhà hàng Âu, Nhật, Hàn, Thái, buffet nướng nhiều dầu mỡ, quán trà sữa. Chỗ quá sang hay phải ngồi nghiêm chỉnh cũng không hợp, vì bé sống mộc và ghét làm màu.
 
-**Mẹo:**
-- Hỏi bé trước 1–2 ngày: "Ăn ốc nha e?" thay vì tự quyết hết. Bé biết mình muốn gì, cho bé chọn giữa 2 chỗ.
-- Đặt bàn hoặc xem quán trước. Tối thứ Bảy quán ốc đông.
-- Chân gà sốt Thái là món ruột. Quán có thì gọi một dĩa, không cần hỏi.
+Vài mẹo:
 
-## Uống / sau bữa ăn
+- Hỏi bé trước một hai ngày, ví dụ "Ăn ốc nha e?", và để bé chọn giữa hai quán. Bé biết mình muốn gì.
+- Xem quán hoặc đặt bàn trước, tối thứ Bảy quán ốc đông.
+- Quán có chân gà sốt Thái thì gọi luôn một dĩa, khỏi hỏi. Đó là món ruột của bé.
 
-- Trà sen củ năng / trà sen vàng, size M, ít ngọt. Đây là ly anh còn nợ bé ("Trà sen củ năng của e đâu"). Trả nợ đúng buổi này là điểm cộng lớn: chứng minh anh nhớ.
+## Uống gì, đi đâu sau bữa ăn
+
+- Trà sen củ năng hoặc trà sen vàng, size M, ít ngọt. Đây là ly anh còn nợ bé từ câu "Trà sen củ năng của e đâu". Trả đúng buổi này thì bé biết anh còn nhớ.
 - Hoặc nước dừa, chè ít ngọt (chè khoai môn, chè bưởi).
-- Đi dạo chỗ có cây, hoa, bờ sông, công viên. Bé thích hoa lá cây cỏ.
+- Đi dạo chỗ có cây, có hoa, bờ sông hay công viên, vì bé thích hoa lá cây cỏ.
 
 ## Quà nhỏ (không bắt buộc)
 
-Buổi đầu không cần quà lớn. Nếu muốn: **một bông hoa hoặc chậu cây nhỏ xíu**. **Hỏi màu trước**, vì câu "hong thích màu đen, màu trắng và vàng" chưa rõ nghĩa (xem [[Phân tích Bé]] mục 5). Chưa hỏi được thì chọn hồng hoặc tím cho an toàn, hoặc mua cây xanh mini.
+Buổi đầu thì quà lớn là thừa. Muốn tặng thì một bông hoa hoặc một chậu cây nhỏ xíu là đủ. Nhớ hỏi màu trước, vì câu "hong thích màu đen, màu trắng và vàng" chưa rõ nghĩa (xem mục 5 trong [[Phân tích Bé]]). Chưa hỏi được thì chọn hoa hồng hoặc tím, hoặc một chậu cây xanh mini.
 
 ## Nói chuyện gì
 
-**Chủ đề dễ mở:**
-- Chuyện ở trường: vụ hiệu trưởng xong chưa? (bé thấy anh nhớ)
-- Hội nghị, chuyện phụ bếp cho bạn
-- Phim Việt hài gần đây. Rủ hẹn sau đi xem phim là có buổi thứ hai
-- Món ăn quê, miền Tây. Danh sách "chưa thử" là cớ cho những buổi hẹn sau
-- Chuyện mắc cười của anh trong tuần. Bé dặn: "có chuyện gì mắc cười thì kể e nghe"
+Mấy chủ đề dễ mở lời:
 
-**Nên:**
-- Nghe nhiều hơn nói. Bé hướng nội, cần thời gian mới mở lòng
-- Bé im lặng một chút là bình thường, đừng cố lấp mọi khoảng trống
-- Giỡn nhẹ, tự giễu được. Bé cũng hay tự giễu
-- Thật lòng. Không khoe, không làm màu
+- Chuyện ở trường: vụ hiệu trưởng xong chưa. Bé sẽ thấy anh nhớ.
+- Hội nghị, chuyện bé phụ bếp cho bạn.
+- Phim Việt hài gần đây. Rủ bé đi xem phim là có luôn buổi hẹn thứ hai.
+- Món ăn quê, miền Tây. Danh sách món bé chưa thử là cớ cho mấy buổi hẹn sau.
+- Chuyện mắc cười của anh trong tuần. Bé đã dặn "có chuyện gì mắc cười thì kể e nghe".
 
-**Tránh:**
-- Than buồn phiền, kể chuyện tiêu cực dài
-- Hỏi dồn về chuyện riêng, tình cũ
-- Hỏi cân nặng, ăn kiêng, bình luận bé ăn nhiều hay ít
-- Kéo dài chủ đề bé đã tự kết thúc
+Nên nghe nhiều hơn nói. Bé hướng nội, cần thời gian mới mở lòng, nên lâu lâu im lặng một chút là bình thường, không cần lấp hết. Giỡn nhẹ và tự giễu được thì tốt, bé cũng hay tự giễu. Cứ thật lòng, đừng khoe, đừng làm màu.
 
-## Tín hiệu đọc bé trong buổi hẹn
+Tránh than buồn phiền hay kể chuyện tiêu cực dài. Đừng hỏi dồn chuyện riêng, chuyện tình cũ. Đừng hỏi cân nặng, ăn kiêng, hay nhận xét bé ăn nhiều ăn ít. Chủ đề nào bé đã tự kết thúc thì đừng kéo dài.
 
-| Bé làm | Nghĩa là |
+## Đọc bé trong buổi hẹn
+
+| Bé làm | Có thể là |
 |---|---|
 | Kể chuyện liên tục, cười, gửi sticker sau buổi hẹn | Vui, thoải mái |
 | Tự chọn món, tự sửa order | Thoải mái, đang là chính mình |
-| Ít nói hẳn, trả lời cụt | Mệt, không vui hoặc bực. Hỏi nhẹ một lần, đừng hỏi dồn |
-| Tự nhắc chuyện lần sau ("bữa nào đi ăn ... nha") | Dấu hiệu rất tốt |
+| Ít nói hẳn, trả lời cụt | Mệt, không vui hoặc bực. Hỏi nhẹ một lần thôi |
+| Tự nhắc lần sau, kiểu "bữa nào đi ăn ... nha" | Dấu hiệu rất tốt |
 
 ## Chuẩn bị
 
-- [ ] Hỏi bé chọn quán (2 lựa chọn) trước thứ Năm 17/12
+- [ ] Hỏi bé chọn quán (hai lựa chọn) trước thứ Năm 17/12
 - [ ] Xem quán, chỗ để xe, đặt bàn nếu được
 - [ ] Hỏi màu hoa bé thích
-- [ ] Xác nhận lại giờ, chỗ gặp vào trưa thứ Bảy
-- [ ] Ăn mặc gọn, sạch, thơm vừa phải. Không cần cầu kỳ
-- [ ] Mang đủ tiền mặt, điện thoại sạc đầy
-- [ ] Xem dự báo mưa. Có áo mưa dự phòng
+- [ ] Trưa thứ Bảy nhắn xác nhận lại giờ và chỗ gặp
+- [ ] Ăn mặc gọn, sạch, thơm vừa phải
+- [ ] Mang đủ tiền mặt, sạc đầy điện thoại
+- [ ] Xem dự báo mưa, mang theo áo mưa
 
 ## Sau buổi hẹn
 
-- Tối đó: nhắn ngắn, cảm ơn và hỏi bé về tới chưa.
-- Hôm sau: dán tin nhắn vào [[Tin nhắn hằng ngày]] để phân tích buổi hẹn.
-- Ghi lại vào [[Nhật ký Bé]]: bé gọi món gì, thích gì, kể gì.
+- Tối đó nhắn ngắn, cảm ơn bé và hỏi bé về tới chưa.
+- Hôm sau dán tin nhắn vào [[Tin nhắn hằng ngày]] để phân tích buổi hẹn.
+- Ghi vào [[Nhật ký Bé]]: bé gọi món gì, thích gì, kể chuyện gì.
