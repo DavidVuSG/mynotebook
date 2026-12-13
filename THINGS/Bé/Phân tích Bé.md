@@ -1,88 +1,126 @@
 ---
 name: Phân tích Bé
-description: Tổng hợp và phân tích từ ghi chép trong [[Bé]], cập nhật 13/12/2026
+description: Phân tích khách quan về bé, có mức độ chắc chắn cho từng nhận định, cập nhật 13/12/2026
 ---
 
 # Phân tích Bé
 
-Dựa trên [[Bé]] (ghi chép của anh và tin nhắn 11–13/12/2026). Đây là suy luận từ một phần nhỏ, không phải kết luận. Thấy sai thì sửa.
+## 0. Nguyên tắc phân tích
 
-## 1. Bé là người như thế nào (tóm 1 câu)
+Phân tích này dựa vào lời bé nói và việc bé làm trong tin nhắn. Nhận xét của anh, kể cả phần "Tính cách của bé" trong [[Bé]], chỉ dùng làm bối cảnh.
 
-Ngoài gai góc, trong mềm: hướng nội, sống thật, nghĩ nhiều, dễ khóc nhưng giấu, có trách nhiệm với việc, rộng rãi với người tử tế và cứng rắn với người trịch thượng.
+Mỗi nhận định có một mức:
 
-## 2. Hai lớp của bé
+- 🟢 Chắc: bé tự nói, hoặc thấy lặp lại nhiều lần.
+- 🟡 Khá chắc: thấy một hai lần, còn cách hiểu khác.
+- 🔴 Giả thuyết: suy luận, cần thêm dữ liệu.
 
-| Bên ngoài (người khác thấy) | Bên trong (bé tự nói) |
-|---|---|
-| Lạnh lùng, "giang hồ", gai góc | Nội tâm sâu, hay khóc |
-| Dứt khoát, gạch ❌ không do dự | Overthinking |
-| Làm tới cùng khi bị đối xử khó nghe | Rộng rãi, sẵn sàng cho đi nếu người ta có tình |
-| Ít nói khi không vui | Đồng cảm, hiểu cảm xúc người khác |
+Hiện mới có ba ngày tin nhắn (11 đến 13/12/2026), và chỉ những đoạn anh chọn ghi lại. Anh dán càng đủ, cả đoạn nhạt hay đoạn không vui, thì phân tích càng sát. Có bằng chứng ngược lại thì phân tích sẽ được sửa, dù kết quả không như anh muốn.
 
-Ý nghĩa: đừng đánh giá cảm xúc của bé qua vẻ ngoài. Bé "bình thường" chưa chắc là bé ổn. Tín hiệu rõ nhất bé tự đưa ra: **ít nói = đang không vui hoặc đang bực**.
+## 1. Tóm tắt
 
-## 3. Quy luật trong gu ăn uống
+🟢 Bé tự nhận mình hướng nội, sống thật, hay overthinking, hay khóc mà không thể hiện ra, bên ngoài gai góc nhưng dễ đồng cảm với người khác.
 
-Đọc kỹ danh sách thì thấy vài quy luật, dùng để đoán món mới bé có thích không:
+🟡 Cách bé cư xử trong tin nhắn khớp với lời tự nhận đó: làm việc có trách nhiệm, biết tự giễu, chọn gì thì chọn dứt khoát.
 
-1. **Không hợp đồ béo ngậy kiểu sữa/kem**: phô mai, trà sữa, matcha latte, oolong sữa, sữa tươi trân châu đều ❌. Ngoại lệ: sữa chua, bánh flan (nhẹ, thanh).
-2. **Không ưa đồ chiên nhiều dầu**: bánh xèo, bột chiên, khoai tây chiên, cơm chiên cá mặn đều ❌. Chọn bánh căn (nướng khuôn) hơn bánh khọt (chiên). Nên ưu tiên món luộc, hấp, nướng, kho, canh.
-3. **Thanh, ít ngọt, tự nhiên**: nước ép không đường, chè ít ngọt, trái cây, nước dừa.
-4. **Miền Tây, cơm nhà, hải sản**: cá lóc kho, canh chua, hủ tiếu Sa Đéc, ốc, ghẹ, cua, mực.
-5. **Không phải sợ caffeine**: bé uống được cà phê và trà đậm. Bé từ chối trà sữa/matcha là vì sữa và vị ngọt béo, không phải vì trà.
+## 2. Bảng bằng chứng
 
-Điểm tưởng mâu thuẫn nhưng hợp lý:
-- "Thích ăn ngọt chút" (cá lóc kho) vs "ít ngọt" (chè, nước): món mặn nêm ngọt kiểu miền Tây thì thích; đồ ngọt và nước uống thì giảm đường.
-- Ghét đồ Thái nhưng mê chân gà sốt Thái: chân gà là ngoại lệ, đừng suy ra bé thích món Thái khác.
+| Nhận định | Mức | Bằng chứng |
+|---|---|---|
+| Ít nói là đang không vui hoặc đang bực | 🟢 | Bé tự nói |
+| Không muốn nghe than phiền lúc bé đang không vui | 🟢 | Bé tự dặn |
+| Thích nghe chuyện mắc cười | 🟢 | Bé tự nói |
+| Bên ngoài gai góc, bên trong nhạy cảm | 🟢 | Bé tự mô tả, anh chưa tận mắt thấy |
+| Có trách nhiệm với công việc | 🟡 | Một lần: soạn giấy tờ, mang xuống trường lúc gần 5h |
+| Rộng rãi với người tử tế, cứng với người trịch thượng | 🟡 | Một lần, vụ hiệu trưởng, và là lời bé kể về mình |
+| Hài hước, biết tự giễu | 🟡 | Một lần: vụ anh Khiêm 20k |
+| Dứt khoát, biết mình muốn gì | 🟡 | Trò chơi món ăn: bé tự sửa danh sách, tự kết thúc |
+| Thấy anh đáng tin nên kể nhiều | 🔴 | Bé kể nhiều chuyện trong ba ngày, nhưng có thể bé vốn hay kể, hoặc đang trong giai đoạn làm quen |
 
-## 4. Những điểm nên hỏi lại
+## 3. Mức độ quan tâm của bé dành cho anh
 
-- **Màu sắc**: "Như hong thích màu đen, màu trắng và vàng" đọc được hai cách: (a) không thích cả ba màu; (b) không thích đen, thích trắng và vàng. Quan trọng khi mua quà, hoa. Hỏi khéo: "Hoa trắng hay hoa vàng đẹp hơn ta?"
-- **Trà sen vàng vs trà sen củ năng**: hai món khác nhau hay cùng một món? Món nào là "ruột", mua ở quán nào?
-- **Nước mía, đồ ngọt đang hạn chế**: vì sức khỏe hay giữ dáng? Biết để động viên đúng cách, không vô tình rủ uống.
-- **Hoa lá cây cỏ**: thích hoa tươi, cây trồng chậu hay đi chỗ có cây (vườn, cánh đồng)?
+Phần này chỉ ghi những gì thấy được, không đoán thay bé.
 
-## 5. Cách nói chuyện
+Dấu hiệu tích cực (🟡):
 
-1. Bé mệt, bực: bênh bé trước, phân tích sau.
-2. Bé kể chuyện vui: giỡn lại nhanh, ngắn, tự nhiên.
-3. Bé ít nói: đừng hỏi dồn "sao vậy, sao vậy". Hỏi một lần nhẹ nhàng, kể chuyện mắc cười, hoặc mua trà sen tới.
-4. Tránh than phiền, kể chuyện buồn đúng lúc bé đang không vui (bé đã dặn).
+- Bé tự kể chuyện công việc và chuyện riêng.
+- Bé chơi trò món ăn tới cuối, còn sửa danh sách giùm anh.
+- Bé giỡn đòi trà sen.
+- Có hẹn 19/12. Anh ghi là "bé hẹn", nhưng chưa rõ ai rủ trước.
+
+Chưa đủ dữ liệu (🔴):
+
+- Bé xem buổi 19/12 là hẹn hò hay đi chơi bạn bè?
+- Ai thường nhắn trước? Bé trả lời nhanh hay chậm?
+- Bé có hỏi han lại anh không, hay chủ yếu kể chuyện mình?
+
+Muốn trả lời mấy câu này cần tin nhắn cả hai chiều, có giờ gửi, trong nhiều ngày. Với dữ liệu hiện có thì chưa nói được bé thích anh hay chưa.
+
+## 4. Quy luật trong gu ăn uống
+
+Mấy quy luật dưới đây giúp đoán một món mới bé có thích hay không:
+
+1. Đồ béo kiểu sữa, kem thì bé không hợp: phô mai, trà sữa, matcha latte, oolong sữa, sữa tươi trân châu đều bị gạch. Sữa chua và bánh flan thì được, vì nhẹ.
+2. Bé không ưa đồ chiên nhiều dầu: bánh xèo, bột chiên, khoai tây chiên, cơm chiên cá mặn đều bị gạch. Bé chọn bánh căn (nướng khuôn) thay vì bánh khọt (chiên). Món luộc, hấp, nướng, kho, canh là an toàn.
+3. Bé chuộng vị thanh, ít ngọt: nước ép không đường, chè ít ngọt, trái cây, nước dừa.
+4. Gu miền Tây, cơm nhà, hải sản: cá lóc kho, canh chua, hủ tiếu Sa Đéc, ốc, ghẹ, cua, mực.
+5. Bé uống được cà phê và trà đậm. Bé gạch trà sữa, matcha vì sữa và vị ngọt béo, còn trà thì bé uống được.
+
+Hai chỗ nhìn qua thì như mâu thuẫn:
+
+- Cá lóc kho bé thích "ngọt chút", còn chè và nước uống thì ít ngọt. Có lẽ món mặn nêm ngọt kiểu miền Tây thì bé thích, đồ ngọt và nước thì bé giảm đường.
+- Bé không thích đồ Thái mà món ruột lại là chân gà sốt Thái. Coi chân gà là ngoại lệ, đừng suy ra bé thích món Thái khác.
+
+## 5. Những điểm nên hỏi lại
+
+- Màu sắc. Câu "Như hong thích màu đen, màu trắng và vàng" hiểu được hai cách: không thích cả ba màu, hoặc không thích đen nhưng thích trắng và vàng. Cần biết trước khi mua quà, mua hoa. Có thể hỏi kiểu: "Hoa trắng hay hoa vàng đẹp hơn ta?"
+- Trà sen vàng và trà sen củ năng là hai món hay một? Món nào bé ghiền hơn, bé hay mua ở quán nào?
+- Bé đang hạn chế nước mía, đồ ngọt vì sức khỏe hay vì giữ dáng? Biết rồi thì khỏi vô tình rủ bé uống.
+- "Thích hoa lá cây cỏ" là thích hoa tươi, cây trồng chậu, hay thích đi chỗ có cây như vườn, cánh đồng?
+
+## 6. Cách nói chuyện
+
+1. Bé mệt hay bực thì bênh bé trước, phân tích sau.
+2. Bé kể chuyện vui thì giỡn lại nhanh, ngắn, tự nhiên.
+3. Bé ít nói thì hỏi nhẹ một lần thôi, đừng hỏi dồn "sao vậy, sao vậy". Kể chuyện mắc cười hoặc mua trà sen tới cũng được.
+4. Đừng than phiền, kể chuyện buồn lúc bé đang không vui. Bé đã dặn.
 5. Bé nói dừng là dừng.
-6. Thật lòng, không làm màu. Bé quý người chân thành.
-7. Nhớ chi tiết bé kể: tên đồng nghiệp, việc ở trường, ở công ty. Hỏi lại sau vài ngày ("vụ ở trường xong chưa e?") là cách cho bé thấy anh để tâm.
+6. Thật lòng, đừng làm màu. (🟡 Suy ra từ vụ hiệu trưởng: bé phản ứng mạnh với thái độ trịch thượng.)
+7. Nhớ chi tiết bé kể: tên đồng nghiệp, chuyện ở trường, ở công ty. Vài hôm sau hỏi lại "vụ ở trường xong chưa e?" để bé thấy anh có để ý.
 
-## 6. Giờ giấc
+## 7. Giờ giấc
 
-Bé ngủ 23h, dậy 7h. Nhắn tin quan trọng trước 22h30. Sau 23h đừng gọi. Bé thích được ngủ: đừng hẹn quá sớm cuối tuần.
+Bé ngủ lúc 23h, dậy lúc 7h. Chuyện cần nhắn thì nhắn trước 22h30, sau 23h đừng gọi. Bé thích ngủ, nên cuối tuần đừng hẹn quá sớm.
 
-## 7. Ý tưởng quà và hẹn hò
+## 8. Ý tưởng quà và hẹn hò
 
-**Quà nhỏ, không cần dịp:**
-- Trà sen củ năng / trà sen vàng size M, ít ngọt
+Quà nhỏ, không cần dịp:
+
+- Trà sen củ năng hoặc trà sen vàng, size M, ít ngọt
 - Sữa chua
 - Trái cây theo mùa, nước dừa
-- Chậu cây nhỏ để bàn làm việc, hoặc bó hoa (hỏi màu trước, xem mục 4)
+- Chậu cây nhỏ để bàn làm việc, hoặc bó hoa (hỏi màu trước, xem mục 5)
 
-**Hẹn đi ăn (từ danh sách "Never tried"):**
-- [ ] Nghêu nướng mỡ hành (bé tò mò, chưa thấy)
-- [ ] Lẩu cá linh bông điên điển (mùa nước nổi, khoảng tháng 8–11)
+Hẹn đi ăn, lấy từ danh sách món bé chưa thử và món bé thích:
+
+- [ ] Nghêu nướng mỡ hành (bé tò mò, chưa thấy bao giờ)
+- [ ] Lẩu cá linh bông điên điển (mùa nước nổi, khoảng tháng 8 đến tháng 11)
 - [ ] Bún cá Châu Đốc
 - [ ] Canh chua cá bông lau
 - [ ] Bò bía
 - [ ] Quán ốc (ốc hương trứng muối, gỏi ốc giác)
 - [ ] Hủ tiếu Sa Đéc, bánh canh ghẹ
 
-**Hẹn đi chơi:** chỗ có cây cỏ, hoa (vườn hoa, công viên, quê), xem phim Việt hài.
+Đi chơi thì chọn chỗ có cây cỏ, hoa (vườn hoa, công viên, về quê), hoặc đi xem phim Việt hài.
 
-**Tránh:** nhà hàng Âu, Nhật, Hàn, Thái; quán trà sữa; món chiên nhiều dầu.
+Nên tránh nhà hàng Âu, Nhật, Hàn, Thái, quán trà sữa và món chiên nhiều dầu.
 
-## 8. Ngày cần nhớ
+## 9. Ngày cần nhớ
 
-- **Sinh nhật: 29/01**. Lần tới 29/01/2027 (tròn 25 tuổi). Chuẩn bị từ giữa tháng 1.
-- Sinh trước Tết Nhâm Ngọ 2002 nên tính âm lịch là tuổi Tân Tỵ, mệnh Kim, khớp với ghi chép.
+- First date: 19h30 thứ Bảy 19/12/2026 (bé hẹn). Kế hoạch ở [[First date 19-12-2026]].
+- Sinh nhật 29/01. Lần tới là 29/01/2027, bé tròn 25 tuổi. Nên chuẩn bị từ giữa tháng 1.
+- Bé sinh trước Tết Nhâm Ngọ 2002, nên tính theo âm lịch là tuổi Tân Tỵ, mệnh Kim, khớp với ghi chép.
 
-## 9. Cập nhật file này
+## 10. Cập nhật file này
 
-Thêm quan sát mới vào [[Nhật ký Bé]]. Khi một điều lặp lại 2–3 lần thì đưa vào [[Bé]] và sửa phân tích ở đây.
+Anh dán tin nhắn vào [[Tin nhắn hằng ngày]], Claude ghi điều mới vào [[Nhật ký Bé]]. Điều gì lặp lại hai ba lần thì chép lên [[Bé]] và sửa phân tích ở đây.
