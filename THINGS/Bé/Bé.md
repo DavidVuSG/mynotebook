@@ -1,3 +1,9 @@
+> [!info] Folder theo dõi Bé
+> - [[Phân tích Bé]]: tổng hợp tính cách, gu, điểm cần hỏi lại, gợi ý quà và hẹn hò
+> - [[Nhật ký Bé]]: ghi điều mới biết về bé, kèm ngày
+>
+> File này là ghi chép gốc. Điều mới biết thì ghi vào Nhật ký trước, đủ chắc rồi chép lên đây.
+
 # Đặng Thị Huỳnh Như
 
 Thích ăn cá, ko thích nấu ăn
