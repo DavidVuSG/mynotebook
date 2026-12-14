@@ -15,11 +15,31 @@ Mỗi lần anh dán tin nhắn, Claude ghi vào đây những gì đã làm và
 
 ## Anh cần làm
 
+- [ ] Đợi bé gõ xong rồi rep. Điều bé cần nghe nhất: không phải lỗi của bé. Gợi ý ở [[Cách rep bé]].
+- [ ] Tối 13/12 khoảng 21h đến 22h nhắn hỏi thăm bé một câu ngắn.
+- [ ] Dán đoạn 9:38 đến 10:08 (đang thiếu) và đoạn sau 10:08.
 - [ ] Rep câu cuối của bé ("Chị có lời khen") nếu chưa rep. Gợi ý ở [[Cách rep bé]].
 - [ ] Dán đoạn tin nhắn sau 9:38 để biết anh đã rep gì, bé kể tiếp gì.
 - [ ] Lần sau dán tin nhắn nhớ giữ giờ gửi, ghi ngày nhắn.
 - [ ] Hỏi bé chọn quán cho buổi 19/12 trước thứ Năm 17/12.
 - [ ] Chuyển repo sang private: vào Settings của repo trên GitHub, kéo xuống Danger zone. Repo đang public, ai cũng đọc được tên đầy đủ, ngày sinh và tin nhắn của bé.
+
+## 13-12-2026: tin nhắn 10:08, bé buồn vì bị "bả" từ chối
+
+Đã làm: chép tin nhắn vào [[Tin nhắn hằng ngày]] (ghép ảnh 29, 30), thêm mục mới đầu [[Cách rep bé]], cập nhật [[Nhật ký Bé]], [[Phân tích Bé]], [[First date 19-12-2026]].
+
+Phát hiện:
+
+- Một người ("bả") lơ tin nhắn, lơ điện thoại của bé rồi nói không muốn làm việc với bé. Chị Trâm nói bả chỉ thích làm với nam. Chưa biết bả là ai vì thiếu đoạn 9:38 đến 10:08.
+- Bé tự trách ("K biết mình sai ở đâu"), buồn, nói tối về khóc, nghĩ hoài không ra. Lần đầu thấy trực tiếp đúng như bé tự tả là hay khóc, hay overthinking.
+- Bé chịu nói thẳng với anh là mình buồn. Bé tự nhận là giấu cảm xúc, nên chuyện này có ý nghĩa. Nhận định "bé thấy anh đáng tin" nâng từ 🔴 lên 🟡.
+
+Về phía anh:
+
+- "Có phong cách lạ vậy lun hỏ ta", "Giờ anh cũng sốc lun": đứng về phía bé, tốt.
+- "Bé khóc thì còn anh thương bé mà": ấm, và là lần đầu anh nói thẳng tình cảm trong đoạn đã dán. Phản ứng của bé sẽ cho biết nhiều điều, nhớ dán lên.
+- "Bé đừng cố hiểu điều gì ngoài khả năng mình nè": ý tốt, nhưng chữ "ngoài khả năng mình" dễ nghe như chê bé.
+- Thiếu câu nói rõ "không phải lỗi của bé". Đó là điều bé cần nghe nhất.
 
 ## 14-12-2026: gom mọi thứ vào file
 

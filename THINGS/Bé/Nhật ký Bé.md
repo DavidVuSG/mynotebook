@@ -79,12 +79,33 @@ Chưa rõ:
 - Cô hiệu trưởng "nói chuyện khó nghe" trong vụ giấy tờ có phải cô Lệ không? Có lẽ không, vì bé quý cô Lệ. Giả thuyết 🔴: sau khi sáp nhập, trường có hiệu trưởng mới, và người đó mới là người khó nghe. Hỏi khéo lại bé.
 - Sau 9:38 anh trả lời gì, bé còn kể gì nữa.
 
+## 13-12-2026, 10:08: bé buồn vì bị "bả" từ chối
+
+Điều mới:
+
+- Có một người ("bả") gặp bé lần đầu xong thì lơ tin nhắn, lơ điện thoại, rồi nói không muốn làm việc với bé. Chị Trâm nói bả "khoái nam", tức chỉ thích làm việc với nam.
+- Bé rất buồn và tự trách: "K biết mình sai ở đâu", "Buồn quá trời", "Tối về khóc nha", "Suy nghĩ hoài luôn, k ra". Lần đầu thấy trực tiếp đúng như bé tự tả: hay khóc, overthinking.
+- Bé nói thẳng với anh là mình buồn, tối sẽ khóc. Bé đang để anh thấy lúc mình yếu lòng.
+
+Cách anh nói chuyện:
+
+- "Có phong cách lạ vậy lun hỏ ta" và "Giờ anh cũng sốc lun": đứng về phía bé, tốt.
+- "Bé khóc thì còn anh thương bé mà": an ủi, và cũng là nói thẳng tình cảm. Cần xem bé đáp lại thế nào.
+- "Bé đừng cố hiểu điều gì ngoài khả năng mình nè": ý tốt nhưng chữ "ngoài khả năng mình" dễ bị hiểu là chê bé.
+- Chưa có câu nào nói rõ "không phải lỗi của bé", là điều bé cần nghe nhất lúc đó.
+
+Chưa rõ:
+
+- "Bả" là ai: hiệu trưởng mới sau sáp nhập, hay một người khác? Thiếu đoạn 9:38 đến 10:08.
+- Bé gõ gì tiếp sau 10:08, bé đáp lại câu "anh thương bé" thế nào.
+
 ## Việc cần làm
 
 - [ ] First date 19h30 ngày 19/12, làm theo checklist trong [[First date 19-12-2026]]
 - [ ] Mua trà sen củ năng (size M, ít ngọt) trong buổi first date. Bé thích món này, dù bé không đòi
 - [ ] Hỏi bé thích hoa màu gì (xem mục 5 trong [[Phân tích Bé]])
 - [ ] Rủ đi ăn nghêu nướng mỡ hành (anh biết quán ở Mỹ Tho, xa nên để dành cho một buổi đi chơi ban ngày)
+- [ ] Tối 13/12 khoảng 21h đến 22h nhắn hỏi thăm bé một câu ngắn (bé nói tối về khóc)
 - [ ] Hỏi lại bé chuyện cô Lệ và trường sáp nhập: giờ bé làm với ai, hiệu trưởng mới thế nào
 - [ ] Lần sau dán tin nhắn nhớ giữ giờ gửi và ghi ngày nhắn
 - [ ] Chuẩn bị sinh nhật 29/01/2027

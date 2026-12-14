@@ -1,6 +1,6 @@
 ---
 name: Phân tích Bé
-description: Phân tích khách quan về bé, có mức độ chắc chắn cho từng nhận định, cập nhật 13/12/2026 (lần 4)
+description: Phân tích khách quan về bé, có mức độ chắc chắn cho từng nhận định, cập nhật 13/12/2026 (lần 5)
 ---
 
 # Phân tích Bé
@@ -30,7 +30,8 @@ Hiện mới có ba ngày tin nhắn (11 đến 13/12/2026), và chỉ những �
 | Ít nói là đang không vui hoặc đang bực | 🟢 | Bé tự nói |
 | Không muốn nghe than phiền lúc bé đang không vui | 🟢 | Bé tự dặn |
 | Thích nghe chuyện mắc cười | 🟢 | Bé tự nói |
-| Bên ngoài gai góc, bên trong nhạy cảm | 🟢 | Bé tự mô tả, anh chưa tận mắt thấy |
+| Bên ngoài gai góc, bên trong nhạy cảm | 🟢 | Bé tự mô tả. Ngày 13/12 lần đầu thấy trực tiếp: "Buồn quá trời, tối về khóc nha" |
+| Hay tự trách, overthinking khi bị đối xử tệ | 🟡 | Một lần: "K biết mình sai ở đâu", "Suy nghĩ hoài luôn, k ra". Khớp với lời bé tự tả |
 | Có trách nhiệm với công việc | 🟢 | Hai lần: soạn giấy tờ mang xuống trường lúc gần 5h; cùng chị Trâm "lên bờ xuống ruộng" để làm được với cô HT |
 | Kiên nhẫn với người khó tính, tự hào khi được tin | 🟡 | Một lần: chuyện cô Lệ (hiệu trưởng), giọng kể có vẻ tự hào |
 | Gắn bó với người mình làm việc cùng, buồn khi mất mối quan hệ | 🟡 | Một lần: cô Lệ xuống làm hiệu phó sau sáp nhập, bé "Đúng buồn luôn" 😭 |
@@ -41,7 +42,7 @@ Hiện mới có ba ngày tin nhắn (11 đến 13/12/2026), và chỉ những �
 | Dứt khoát, biết mình muốn gì | 🟢 | Trò chơi món ăn: gạch ❌ thẳng, tự sửa danh sách, tự kết thúc. Thấy nhiều lần trong cùng một đoạn |
 | Hay tự kể mình đang làm gì | 🟢 | Ba lần: hội nghị, phụ bếp cho Hương, gửi ảnh sự kiện để kể chuyện cô HT |
 | Dễ bị ảnh hưởng bởi người xung quanh trong chuyện ăn uống | 🔴 | Một lần: hạn chế nước mía vì đồng nghiệp Marketing không cho uống |
-| Thấy anh đáng tin nên kể nhiều | 🔴 | Bé kể nhiều chuyện trong ba ngày, nhưng có thể bé vốn hay kể, hoặc đang trong giai đoạn làm quen |
+| Thấy anh đáng tin nên kể nhiều | 🟡 | Bé kể nhiều chuyện, và ngày 13/12 bé nói thẳng với anh là mình buồn, tối sẽ khóc. Bé tự mô tả là giấu cảm xúc, nên chịu nói ra với anh là đáng kể. Vẫn có thể bé vốn hay kể |
 
 ## 3. Mức độ quan tâm của bé dành cho anh
 
@@ -49,6 +50,7 @@ Phần này chỉ ghi những gì thấy được, không đoán thay bé.
 
 Dấu hiệu tích cực (🟡):
 
+- Bé cho anh thấy lúc mình yếu lòng: "Buồn quá trời, tối về khóc nha" (13/12, 10:08). Bé tự nhận là không thể hiện cảm xúc ra ngoài, nên điều này có ý nghĩa.
 - Bé chủ động mở chuyện với anh: "Gửi mấy tấm hình này cái e có chuyện để kể" (13/12, 9:36). Đây là dấu hiệu rõ nhất tới giờ, vì bé tự tìm cớ để nói chuyện với anh.
 - Bé tự kể chuyện công việc và chuyện riêng.
 - Bé chơi trò món ăn tới cuối, còn sửa danh sách giùm anh.
@@ -59,6 +61,7 @@ Dấu hiệu tích cực (🟡):
 Chưa đủ dữ liệu (🔴):
 
 - Bé xem buổi 19/12 là hẹn hò hay đi chơi bạn bè?
+- Bé đáp lại câu "Bé khóc thì còn anh thương bé mà" (13/12, 10:08) thế nào? Đây là lần đầu anh nói thẳng tình cảm trong tin nhắn đã dán, nên phản ứng của bé là dữ liệu quan trọng.
 - Ai thường nhắn trước? Bé trả lời nhanh hay chậm? Mới có một lần thấy bé nhắn trước (9:36 ngày 13/12).
 - Bé có hỏi han lại anh không, hay chủ yếu kể chuyện mình? Trong đoạn ngày 13/12, bé không hỏi lại gì về anh, nhưng đó là trò chơi do anh dẫn nên chưa tính.
 

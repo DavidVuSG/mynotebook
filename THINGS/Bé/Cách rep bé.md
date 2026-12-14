@@ -7,6 +7,76 @@ description: Tin nhắn với bé kèm gợi ý cách trả lời, cập nhật 
 
 Đây chỉ là gợi ý. Anh sửa lại theo giọng mình cho tự nhiên, đừng chép y nguyên. Mỗi lần chỉ nên gửi một hai câu, đừng gửi cả đoạn văn.
 
+## 13-12-2026, 10:08: bé bị "bả" từ chối làm việc
+
+### Tin nhắn
+
+```
+[10:08] A: (đầu bị cắt) ... Làm việc với nữ cũng dễ mà ta
+[10:08] E: Chị Trâm hiểu cách lv của e ntn
+[10:08] E: Chị Trâm còn khẳng định bả khoái nam
+[10:08] E: Nên e mới biết á
+[10:08] E: Chứ mới xuống ra mắt lần đầu
+[10:08] E: Về nt trao đổi hay gọi nữa mà bả lơ lơ sao á
+[10:08] E: Lúc đó bả mới kêu k muốn lv với e
+[10:08] E: Trời ơi bữa đó đúng sốc
+[10:08] A: Có phong cách lạ vậy lun hỏ ta
+[10:08] E: K biết mình sai ở đâu
+[10:08] A: Giờ anh cũng sốc lun
+[10:08] E: Buồn quá trời
+[10:08] E: Tối về khóc nha
+[10:08] E: Suy nghĩ hoài luôn
+[10:08] E: K ra
+[10:08] A: Bé khóc thì còn anh thương bé mà
+[10:08] A: Bé đừng cố hiểu điều gì ngoài khả năng mình nè (Seen)
+[10:08] E: (đang gõ...)
+```
+
+### Bé đang cần gì
+
+Bé kể một người ("bả", chưa rõ là ai) gặp bé lần đầu xong thì lơ tin nhắn, lơ điện thoại, rồi nói không muốn làm việc với bé. Chị Trâm nói bả chỉ thích làm việc với nam. Điều làm bé đau nhất là câu "K biết mình sai ở đâu", rồi "Suy nghĩ hoài luôn, k ra". Bé đang tự trách mình và đang overthinking.
+
+Bé cần nghe một điều: **không phải lỗi của bé**. Câu trả lời tốt nhất là câu cho bé lý do để tin điều đó, dùng chính chuyện bé đã kể.
+
+### Rep ngay bây giờ
+
+Bé đang gõ, nên **đợi bé gửi xong rồi mới rep**, đừng chen ngang. Nếu bé vẫn còn buồn, gửi thành hai ba tin:
+
+> Bé hông có sai đâu. Chị Trâm nói rồi đó, bả khoái làm với nam, đâu phải tại bé làm dở
+
+> Cô Lệ khó cỡ "sát thủ" mà bé còn làm được, thì người ta lơ bé là chuyện của người ta thôi
+
+> Tối buồn thì cứ khóc, khóc xong nhắn anh, anh nghe bé kể
+
+Nếu muốn ngắn:
+
+> Bé hông sai gì hết. Cô Lệ khó vậy bé còn làm được mà
+
+### Câu anh đã rep
+
+| Bé nói | Anh đã rep | Đánh giá | Có thể rep |
+|---|---|---|---|
+| Bả lơ tin nhắn, kêu không muốn làm với bé | "Có phong cách lạ vậy lun hỏ ta" | Tốt. Đứng về phía bé, coi cái lạ là ở bả | Giữ nguyên |
+| "K biết mình sai ở đâu" | "Giờ anh cũng sốc lun" | Được. Đồng cảm, nhưng chưa trả lời nỗi lo "mình sai ở đâu" | "Bé hông sai đâu, người ta có cái gu riêng thôi" |
+| "Buồn quá trời, tối về khóc nha, suy nghĩ hoài k ra" | "Bé khóc thì còn anh thương bé mà" | Ấm, an ủi được. Đây cũng là câu nói thẳng tình cảm, nên để ý bé phản ứng sao | Giữ nguyên |
+| (như trên) | "Bé đừng cố hiểu điều gì ngoài khả năng mình nè" | Ý tốt (khuyên bé đừng nghĩ nữa), nhưng chữ "ngoài khả năng mình" dễ nghe như chê bé không đủ sức hiểu | "Bé đừng nghĩ nữa, chuyện đó do bả chứ hông phải do bé" |
+
+### Nên tránh
+
+- Phân tích bả đúng sai, hay bày cách lấy lòng bả. Lúc này bé chưa cần lời khuyên.
+- Chê bả nặng lời. Bả là đối tác công việc của bé, bé còn phải gặp.
+- Kể chuyện buồn của anh cho "đồng cảm". Bé đã dặn tránh than buồn lúc bé không vui.
+- Nhắn dồn nhiều tin khi bé đang gõ.
+- Lặp lại "anh thương bé" thêm nhiều lần nếu bé chưa đáp lại. Một lần là đủ, để bé tự phản hồi.
+
+### Tối nay
+
+Bé nói "Tối về khóc nha". Tối nay, khoảng 21h đến 22h, nhắn hỏi thăm một câu ngắn, không nhắc lại chuyện bả:
+
+> Bé về tới nhà chưa, ăn gì chưa?
+
+Nếu bé tự nhắc lại chuyện đó thì nghe tiếp. Nếu không thì nói chuyện vui, kể chuyện mắc cười.
+
 ## 13-12-2026, 9:36 đến 9:38: chuyện cô Lệ
 
 ### Tin nhắn
@@ -88,6 +158,10 @@ Rút từ [[Phân tích Bé]] mục 6, dùng khi gặp tình huống tương t�
 **Bé buồn.** Gọi tên cảm xúc của bé, đừng khuyên ngay:
 
 > Nghe tiếc thiệt á. Bé buồn cũng phải
+
+**Bé tự trách mình ("mình sai ở đâu").** Nói rõ là không phải lỗi bé, kèm một lý do cụ thể từ chuyện bé từng kể:
+
+> Bé hông sai đâu. Người khó như cô Lệ bé còn làm được mà
 
 **Bé được khen.** Khen theo, nói cụ thể bé giỏi ở chỗ nào:
 
