@@ -21,6 +21,8 @@ Nên về lúc bé còn đang vui, đừng kéo tới lúc bé mệt.
 
 ## Chọn chỗ ăn
 
+Bé làm sự kiện ở khu Sài Gòn (có sự kiện ở Chánh Hưng, quận 8). Tối thứ Bảy nên chọn quán gần chỗ bé ở hoặc chỗ bé làm, để bé khỏi đi xa rồi về trễ. Quán nghêu nướng ở Mỹ Tho thì để dành cho một buổi đi chơi ban ngày.
+
 Theo gu của bé trong [[Bé]], ưu tiên từ trên xuống:
 
 1. Quán ốc: ốc hương trứng muối, gỏi ốc giác. Ốc là món bé thích nhất, quán ốc lại thoải mái, vừa ăn vừa nói chuyện được. Quán có nghêu nướng mỡ hành thì gọi thêm, bé đang tò mò món này.
@@ -33,11 +35,11 @@ Vài mẹo:
 
 - Hỏi bé trước một hai ngày, ví dụ "Ăn ốc nha e?", và để bé chọn giữa hai quán. Bé biết mình muốn gì.
 - Xem quán hoặc đặt bàn trước, tối thứ Bảy quán ốc đông.
-- Quán có chân gà sốt Thái thì gọi luôn một dĩa, khỏi hỏi. Đó là món ruột của bé.
+- Quán có chân gà thì gọi luôn một dĩa, khỏi hỏi. Đó là món ruột của bé.
 
 ## Uống gì, đi đâu sau bữa ăn
 
-- Trà sen củ năng hoặc trà sen vàng, size M, ít ngọt. Đây là ly anh còn nợ bé từ câu "Trà sen củ năng của e đâu". Trả đúng buổi này thì bé biết anh còn nhớ.
+- Trà sen củ năng hoặc trà sen vàng, size M, ít ngọt. Bé từng hỏi "Trà sen củ năng của e đâu" khi thấy danh sách nước không có món mình thích. Mua đúng món này thì bé biết anh nhớ.
 - Hoặc nước dừa, chè ít ngọt (chè khoai môn, chè bưởi).
 - Đi dạo chỗ có cây, có hoa, bờ sông hay công viên, vì bé thích hoa lá cây cỏ.
 
@@ -50,6 +52,8 @@ Buổi đầu thì quà lớn là thừa. Muốn tặng thì một bông hoa ho�
 Mấy chủ đề dễ mở lời:
 
 - Chuyện ở trường: vụ hiệu trưởng xong chưa. Bé sẽ thấy anh nhớ.
+- Chuyện cô Lệ "sát thủ" và chị Trâm, trường sáp nhập rồi giờ bé làm việc với ai. Khen bé vụ làm được với cô Lệ.
+- Vụ "cú ghét đầu tiên" (13/12): đây là chuyện cũ bé đã vượt qua. Nếu bé nhắc thì khen bé lật kèo được, đừng an ủi nhiều (bé ngại bị an ủi).
 - Hội nghị, chuyện bé phụ bếp cho bạn.
 - Phim Việt hài gần đây. Rủ bé đi xem phim là có luôn buổi hẹn thứ hai.
 - Món ăn quê, miền Tây. Danh sách món bé chưa thử là cớ cho mấy buổi hẹn sau.

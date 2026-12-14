@@ -31,6 +31,10 @@ E: [sticker]
 
 <!-- Dán tin nhắn mới bên dưới dòng này -->
 
+## 13-12-2026 (dán lúc 09:57)
+
+Bối cảnh: trò chọn món ăn, anh đưa danh sách, bé chọn. Bản dán không có giờ gửi nên chưa biết đoạn này nhắn ngày nào.
+
 **You:** Bắp xào , bắp luộc
 **Đặng Thị Huỳnh ...:** Bắp mỹ luộc
 **You:** Xúc xích, bánh tráng trộn
@@ -129,4 +133,73 @@ E: [sticker]
 **You** *(replying to **Đặng Thị Huỳnh Như:** "Bò nhúng giấm")*: Bé thích món nì hẻ
 **Đặng Thị Huỳnh ...:** *(sticker: cute white cat sitting)*
 
+✅ Đã phân tích 13-12-2026. Kết quả ở [[Nhật ký Bé]] và [[Phân tích Bé]].
 
+## 13-12-2026, 9:36 đến 9:38 (anh gửi qua chat)
+
+Bối cảnh: anh chép lại từ các ảnh chụp màn hình 25 đến 28, các ảnh trùng nhau một phần. Dưới đây đã ghép lại theo thứ tự và bỏ dòng trùng. Ảnh không ghi rõ ai thả ❤️. Ngày lấy theo câu "Hôm nay bé có nhắn á" anh nói trong chat ngày 13/12.
+
+[9:36] E: Gửi mấy tấm hình này cái e có chuyện để kể
+[9:36] E: [ảnh] (trả lời một tấm ảnh bé gửi trước đó) Tấm này ❤️
+[9:36] A: Em đi event gì nè ❤️
+[9:36] A: Chánh Hưng là q8 ❤️ (Seen)
+[9:36] E: E và chị Trâm kẹp cô HT đc mệnh danh là sát thủ ❤️
+[9:36] E: (trả lời "Chánh Hưng là q8") Đr a
+[9:36] E: Cô này rất là khó tính và nghiêm khắc ❤️
+[9:36] E: Nhỏ xíu vậy thôi chứ quyền lực dữ lắm
+[9:36] E: Làm việc đầy cẩn trọng và khó tính cực kỳ
+[9:36] E: 2 chị em tui lên bờ xuống ruộng mới tạo được lòng tin
+[9:36] E: Làm việc được với cổ
+
+[9:37] E: Khâu làm quen đã rất khó rồi về sau e có thể tự làm việc với cô thì lại sáp nhập trường
+[9:37] E: Cô xuống làm hiệu phó 😭
+[9:37] E: Đúng buồn luôn
+[9:38] E: Cô tên Lệ
+[9:38] A: (trả lời "Cô tên Lệ") Cùng tên má anh ❤️ (Seen)
+[9:38] E: Chị Trâm nói e làm việc với cô Lệ này được là hay rồi. Chị có lời khen ❤️
+
+Đoạn sau 9:38 chưa có.
+
+✅ Đã phân tích 13-12-2026 (đoạn 9:36 đến 9:38). Gợi ý trả lời ở [[Cách rep bé]].
+
+## 13-12-2026, 10:08 (anh gửi qua chat)
+
+Bối cảnh: chép từ ảnh 29 và 30 (ảnh 30 là đoạn đầu), đã ghép và bỏ dòng trùng. Thiếu đoạn từ 9:38 đến 10:08, nên chưa biết "bả" là ai. Ảnh không ghi rõ ai thả ❤️, nên đã bỏ hết ❤️.
+
+[10:08] A: (đầu bị cắt) ... Làm việc với nữ cũng dễ mà ta
+[10:08] E: Chị Trâm hiểu cách lv của e ntn
+[10:08] E: Chị Trâm còn khẳng định bả khoái nam
+[10:08] E: Nên e mới biết á
+[10:08] E: Chứ mới xuống ra mắt lần đầu
+[10:08] E: Về nt trao đổi hay gọi nữa mà bả lơ lơ sao á
+[10:08] E: Lúc đó bả mới kêu k muốn lv với e
+[10:08] E: Trời ơi bữa đó đúng sốc
+[10:08] A: Có phong cách lạ vậy lun hỏ ta
+[10:08] E: K biết mình sai ở đâu
+[10:08] A: Giờ anh cũng sốc lun
+[10:08] E: Buồn quá trời
+[10:08] E: Tối về khóc nha
+[10:08] E: Suy nghĩ hoài luôn
+[10:08] E: K ra
+[10:08] A: Bé khóc thì còn anh thương bé mà
+[10:08] A: Bé đừng cố hiểu điều gì ngoài khả năng mình nè (Seen)
+[10:08] E: (đang gõ...)
+
+✅ Đã phân tích 13-12-2026 (đoạn 10:08). Gợi ý trả lời ở [[Cách rep bé]].
+
+## 13-12-2026, 10:13 (anh gửi qua chat)
+
+Bối cảnh: chép từ ảnh 31. Ảnh không ghi rõ ai thả ❤️, nên đã bỏ hết ❤️.
+
+[10:13] E: Mà đây là cú ghét đầu tiên của e
+[10:13] A: Bé hông có sai đâu. Chị Trâm nói rồi đó, bả khoái làm với nam, đâu phải tại bé làm dở (Seen)
+[10:13] E: Mà lúc đó cũng tự ái ghê á a
+[10:13] E: Xong tối đến
+[10:13] E: Chị Trâm còn nt
+[10:13] E: Với 1 chị nữa nt
+[10:13] E: An ủi
+[10:13] E: Ê lúc đó quê nha
+[10:13] E: Chưa có buồn đến vậy mà tự nhiên an ủi tui dữ vậy
+[10:13] E: (đang gõ...)
+
+✅ Đã phân tích 13-12-2026 (đoạn 10:13). Đoạn này cho thấy đoạn 10:08 là bé **kể lại chuyện cũ**, không phải chuyện đang xảy ra. Gợi ý trả lời ở [[Cách rep bé]].
