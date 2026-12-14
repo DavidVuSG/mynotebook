@@ -7,6 +7,43 @@ description: Tin nhắn với bé kèm gợi ý cách trả lời, cập nhật 
 
 Đây chỉ là gợi ý. Anh sửa lại theo giọng mình cho tự nhiên, đừng chép y nguyên. Mỗi lần chỉ nên gửi một hai câu, đừng gửi cả đoạn văn.
 
+## 14-12-2026, 22:38: nên nhắn gì bây giờ
+
+Claude chưa thấy tin nhắn nào sau 10:13 ngày 13/12, nên gợi ý dưới đây dựa trên giờ giấc và những gì đã biết. Anh dán đoạn mới thì Claude sửa lại cho sát.
+
+### Bây giờ (trước 23h, tối thứ Hai)
+
+Bé ngủ lúc 23h, nên tối nay chỉ nhắn một câu ngắn, không mở chuyện mới, không hỏi gì bắt bé phải trả lời dài:
+
+> Bé ngủ sớm nha, mai đi làm vui vẻ 😴
+
+Nếu hôm nay hai người chưa nói chuyện gì, có thể thêm một câu nhắc lại chuyện hôm qua cho bé thấy anh nhớ:
+
+> Mai gặp ai khó như cô Lệ thì nhớ kể anh nghe nha
+
+Nếu đã quá 23h thì đừng nhắn, để sáng mai.
+
+### Sáng hoặc trưa mai (thứ Ba 15/12)
+
+Việc quan trọng nhất tuần này là chốt chỗ cho buổi 19/12, hạn chót thứ Năm 17/12. Hỏi nhẹ, cho bé chọn giữa hai món bé thích:
+
+> Thứ Bảy mình đi ăn ốc hay hủ tiếu Sa Đéc nè bé? Bé chọn đi 😆
+
+Khi bé chọn rồi:
+
+> Ok để anh kiếm quán gần chỗ bé
+
+Nếu bé đang vui và muốn nói chuyện, hỏi thêm một câu cho rõ chuyện hôm qua:
+
+> Mà hôm qua bé kể bả ghét bé đó, bả là cô Lệ luôn hả?
+
+### Nên tránh
+
+- Nhắn dài, hỏi nhiều câu lúc gần 23h.
+- Nhắc lại chuyện buồn hôm qua, hỏi "bé hết buồn chưa". Bé đã nói là chuyện cũ, và ngại bị an ủi nhiều.
+- Nói lại "anh thương bé". Bé chưa đáp câu hôm qua, cứ để bé tự phản hồi.
+- Tự quyết quán rồi báo bé. Bé biết mình muốn gì, để bé chọn.
+
 ## 13-12-2026, 10:13: bé kể tiếp, hóa ra là chuyện cũ
 
 ### Tin nhắn
