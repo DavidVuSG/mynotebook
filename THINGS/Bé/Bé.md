@@ -1,4 +1,5 @@
 > [!info] Folder theo dõi Bé
+> - [[Claude báo cáo]]: Claude ghi lại sau mỗi lần phân tích, và những việc anh cần làm
 > - [[Phân tích Bé]]: tổng hợp tính cách, gu, điểm cần hỏi lại, gợi ý quà và hẹn hò
 > - [[Nhật ký Bé]]: ghi điều mới biết về bé, kèm ngày
 > - [[Tin nhắn hằng ngày]]: dán tin nhắn vào đây để Claude phân tích
