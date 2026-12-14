@@ -18,8 +18,6 @@ Mỗi lần anh dán tin nhắn, Claude ghi vào đây những gì đã làm và
 - [ ] Đợi bé gõ xong rồi rep. Điều bé cần nghe nhất: không phải lỗi của bé. Gợi ý ở [[Cách rep bé]].
 - [ ] Tối 13/12 khoảng 21h đến 22h nhắn hỏi thăm bé một câu ngắn.
 - [ ] Dán đoạn 9:38 đến 10:08 (đang thiếu) và đoạn sau 10:08.
-- [ ] Rep câu cuối của bé ("Chị có lời khen") nếu chưa rep. Gợi ý ở [[Cách rep bé]].
-- [ ] Dán đoạn tin nhắn sau 9:38 để biết anh đã rep gì, bé kể tiếp gì.
 - [ ] Lần sau dán tin nhắn nhớ giữ giờ gửi, ghi ngày nhắn.
 - [ ] Hỏi bé chọn quán cho buổi 19/12 trước thứ Năm 17/12.
 - [ ] Chuyển repo sang private: vào Settings của repo trên GitHub, kéo xuống Danger zone. Repo đang public, ai cũng đọc được tên đầy đủ, ngày sinh và tin nhắn của bé.
