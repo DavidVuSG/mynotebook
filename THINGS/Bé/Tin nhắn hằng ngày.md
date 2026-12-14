@@ -160,4 +160,4 @@ Bối cảnh: anh chép lại từ các ảnh chụp màn hình 25 đến 28, c�
 
 Đoạn sau 9:38 chưa có.
 
-✅ Đã phân tích 13-12-2026 (đoạn 9:36 đến 9:38).
+✅ Đã phân tích 13-12-2026 (đoạn 9:36 đến 9:38). Gợi ý trả lời ở [[Cách rep bé]].
