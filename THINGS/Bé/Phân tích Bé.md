@@ -1,6 +1,6 @@
 ---
 name: Phân tích Bé
-description: Phân tích khách quan về bé, có mức độ chắc chắn cho từng nhận định, cập nhật 13/12/2026 (lần 3)
+description: Phân tích khách quan về bé, có mức độ chắc chắn cho từng nhận định, cập nhật 13/12/2026 (lần 4)
 ---
 
 # Phân tích Bé
@@ -32,8 +32,10 @@ Hiện mới có ba ngày tin nhắn (11 đến 13/12/2026), và chỉ những �
 | Thích nghe chuyện mắc cười | 🟢 | Bé tự nói |
 | Bên ngoài gai góc, bên trong nhạy cảm | 🟢 | Bé tự mô tả, anh chưa tận mắt thấy |
 | Có trách nhiệm với công việc | 🟢 | Hai lần: soạn giấy tờ mang xuống trường lúc gần 5h; cùng chị Trâm "lên bờ xuống ruộng" để làm được với cô HT |
-| Kiên nhẫn với người khó tính, tự hào khi được tin | 🟡 | Một lần: chuyện cô HT, giọng kể có vẻ tự hào |
-| Phân biệt người khó tính (nhưng làm việc giỏi) với người trịch thượng | 🔴 | Bé nể cô HT dù cô rất khó, nhưng làm tới cùng với người nói chuyện khó nghe. Cần thêm ví dụ, và cần biết cô HT có phải người trong vụ trước không |
+| Kiên nhẫn với người khó tính, tự hào khi được tin | 🟡 | Một lần: chuyện cô Lệ (hiệu trưởng), giọng kể có vẻ tự hào |
+| Gắn bó với người mình làm việc cùng, buồn khi mất mối quan hệ | 🟡 | Một lần: cô Lệ xuống làm hiệu phó sau sáp nhập, bé "Đúng buồn luôn" 😭 |
+| Muốn anh biết khi mình được khen | 🔴 | Một lần: bé kể lại lời khen của chị Trâm |
+| Phân biệt người khó tính (nhưng làm việc giỏi) với người trịch thượng | 🔴 | Bé nể cô Lệ dù cô rất khó, nhưng làm tới cùng với cô hiệu trưởng nói chuyện khó nghe. Chưa rõ hai người có phải một không |
 | Rộng rãi với người tử tế, cứng với người trịch thượng | 🟡 | Một lần, vụ hiệu trưởng, và là lời bé kể về mình |
 | Hài hước, biết tự giễu | 🟡 | Một lần: vụ anh Khiêm 20k |
 | Dứt khoát, biết mình muốn gì | 🟢 | Trò chơi món ăn: gạch ❌ thẳng, tự sửa danh sách, tự kết thúc. Thấy nhiều lần trong cùng một đoạn |
@@ -84,18 +86,19 @@ Hai chỗ nhìn qua thì như mâu thuẫn:
 - ~~Bé hạn chế nước mía vì sức khỏe hay giữ dáng?~~ Đã rõ ngày 13/12: vì đồng nghiệp bên Marketing không cho uống từ lúc làm sự kiện.
 - Bò nhúng giấm (Hương nấu): bé có thích không? Anh hỏi rồi, bé mới gửi sticker.
 - Ếch, lươn: bé thích hay không? Bé chỉ nói "Má ơi".
-- "Cô HT" có phải cô hiệu trưởng trong vụ giấy tờ trước không? Chị Trâm là đồng nghiệp thân hay chỉ làm chung?
+- Cô hiệu trưởng khó nghe trong vụ giấy tờ có phải cô Lệ không, hay là hiệu trưởng mới sau sáp nhập? Chị Trâm là đồng nghiệp thân hay chỉ làm chung?
 - "Thích hoa lá cây cỏ" là thích hoa tươi, cây trồng chậu, hay thích đi chỗ có cây như vườn, cánh đồng?
 
 ## 6. Cách nói chuyện
 
-1. Bé mệt hay bực thì bênh bé trước, phân tích sau.
-2. Bé kể chuyện vui thì giỡn lại nhanh, ngắn, tự nhiên.
-3. Bé ít nói thì hỏi nhẹ một lần thôi, đừng hỏi dồn "sao vậy, sao vậy". Kể chuyện mắc cười hoặc mua trà sen tới cũng được.
-4. Đừng than phiền, kể chuyện buồn lúc bé đang không vui. Bé đã dặn.
-5. Bé nói dừng là dừng. (🟢 Ngày 13/12 bé đã kết thúc "chương trình ẩm thực", anh vẫn hỏi thêm tráng miệng, bé trả lời cho xong rồi "No rồi ạ".)
-6. Thật lòng, đừng làm màu. (🟡 Suy ra từ vụ hiệu trưởng: bé phản ứng mạnh với thái độ trịch thượng.)
-7. Nhớ chi tiết bé kể: tên đồng nghiệp, chuyện ở trường, ở công ty. Vài hôm sau hỏi lại "vụ ở trường xong chưa e?" để bé thấy anh có để ý.
+1. Bé mệt, bực hay buồn thì đáp lại cảm xúc của bé trước, rồi mới nói chuyện khác. (🟡 Ngày 13/12 bé nói "Đúng buồn luôn" về cô Lệ, anh trả lời "Cùng tên má anh" mà chưa đáp lại cái buồn.)
+2. Bé kể mình được khen thì khen theo, nói cụ thể bé giỏi ở chỗ nào. Ví dụ: "Làm được với người khó vậy là giỏi thiệt đó".
+3. Bé kể chuyện vui thì giỡn lại nhanh, ngắn, tự nhiên.
+4. Bé ít nói thì hỏi nhẹ một lần thôi, đừng hỏi dồn "sao vậy, sao vậy". Kể chuyện mắc cười hoặc mua trà sen tới cũng được.
+5. Đừng than phiền, kể chuyện buồn lúc bé đang không vui. Bé đã dặn.
+6. Bé nói dừng là dừng. (🟢 Ngày 13/12 bé đã kết thúc "chương trình ẩm thực", anh vẫn hỏi thêm tráng miệng, bé trả lời cho xong rồi "No rồi ạ".)
+7. Thật lòng, đừng làm màu. (🟡 Suy ra từ vụ hiệu trưởng: bé phản ứng mạnh với thái độ trịch thượng.)
+8. Nhớ chi tiết bé kể: tên đồng nghiệp, chuyện ở trường, ở công ty. Vài hôm sau hỏi lại "vụ ở trường xong chưa e?" để bé thấy anh có để ý.
 
 ## 7. Giờ giấc
 

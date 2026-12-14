@@ -68,10 +68,16 @@ Dấu hiệu tích cực (🟡):
 
 Cách anh nói chuyện: anh hỏi "Em đi event gì nè" và nói được Chánh Hưng ở quận 8. Hỏi đúng chuyện bé muốn kể, có để ý chi tiết, nên giữ cách này.
 
+Phần tiếp theo (9:37 đến 9:38):
+
+- "Cô HT" là cô hiệu trưởng, tên Lệ. Bé vừa làm việc được với cô thì trường sáp nhập, cô xuống làm hiệu phó. Bé nói "Đúng buồn luôn" 😭. Bé buồn vì công sức tạo quan hệ bị mất, và có vẻ cũng thương cô.
+- Chị Trâm khen bé làm việc được với cô Lệ là hay rồi. Bé kể lại lời khen này cho anh nghe.
+- Anh trả lời "Cùng tên má anh". Câu này nhẹ nhàng, có chia sẻ chuyện nhà, nhưng không đáp lại cái buồn bé vừa nói. Trong đoạn đã dán, anh cũng chưa đáp lại lời khen.
+
 Chưa rõ:
 
-- "Cô HT" có phải cô hiệu trưởng trong vụ giấy tờ trước đó không? Nếu đúng thì đây là cùng một người khó tính mà bé đã chinh phục được.
-- Sau đó anh trả lời gì, bé còn kể gì nữa. Lần sau dán luôn đoạn sau.
+- Cô hiệu trưởng "nói chuyện khó nghe" trong vụ giấy tờ có phải cô Lệ không? Có lẽ không, vì bé quý cô Lệ. Giả thuyết 🔴: sau khi sáp nhập, trường có hiệu trưởng mới, và người đó mới là người khó nghe. Hỏi khéo lại bé.
+- Sau 9:38 anh trả lời gì, bé còn kể gì nữa.
 
 ## Việc cần làm
 
@@ -79,6 +85,6 @@ Chưa rõ:
 - [ ] Mua trà sen củ năng (size M, ít ngọt) trong buổi first date. Bé thích món này, dù bé không đòi
 - [ ] Hỏi bé thích hoa màu gì (xem mục 5 trong [[Phân tích Bé]])
 - [ ] Rủ đi ăn nghêu nướng mỡ hành (anh biết quán ở Mỹ Tho, xa nên để dành cho một buổi đi chơi ban ngày)
-- [ ] Hỏi lại bé chuyện cô HT: sự kiện xong chưa, cô có khen gì không
+- [ ] Hỏi lại bé chuyện cô Lệ và trường sáp nhập: giờ bé làm với ai, hiệu trưởng mới thế nào
 - [ ] Lần sau dán tin nhắn nhớ giữ giờ gửi và ghi ngày nhắn
 - [ ] Chuẩn bị sinh nhật 29/01/2027
