@@ -81,6 +81,8 @@ Chưa rõ:
 
 ## 13-12-2026, 10:08: bé buồn vì bị "bả" từ chối
 
+> [!warning] Đã sửa ở mục 10:13 bên dưới: đây là bé kể lại chuyện cũ, không phải chuyện đang xảy ra.
+
 Điều mới:
 
 - Có một người ("bả") gặp bé lần đầu xong thì lơ tin nhắn, lơ điện thoại, rồi nói không muốn làm việc với bé. Chị Trâm nói bả "khoái nam", tức chỉ thích làm việc với nam.
@@ -99,13 +101,29 @@ Chưa rõ:
 - "Bả" là ai: hiệu trưởng mới sau sáp nhập, hay một người khác? Thiếu đoạn 9:38 đến 10:08.
 - Bé gõ gì tiếp sau 10:08, bé đáp lại câu "anh thương bé" thế nào.
 
+## 13-12-2026, 10:13: hóa ra là chuyện cũ
+
+Điều mới:
+
+- "Mà đây là cú ghét đầu tiên của e", "lúc đó cũng tự ái ghê", "Xong tối đến chị Trâm còn nt, với 1 chị nữa nt, an ủi". Bé đang kể lại chuyện đã qua. Mấy câu buồn, khóc, nghĩ hoài lúc 10:08 nhiều khả năng là cảm giác hồi đó.
+- Ghép lại thì "bả" nhiều khả năng là cô Lệ (🟡): lần đầu ra mắt cô lơ bé, nói không muốn làm việc với bé; sau đó bé với chị Trâm mới được cô tin. Cần bé xác nhận.
+- "Ê lúc đó quê nha. Chưa có buồn đến vậy mà tự nhiên an ủi tui dữ vậy": bé thấy ngại khi bị an ủi nhiều. Khớp với lời bé tự tả là không thể hiện cảm xúc ra ngoài.
+- Bé bị chạm tự ái thì buồn, nhưng rồi làm tới cùng và lật lại được. Đây là lần thứ hai thấy bé làm việc tới nơi tới chốn.
+- Có người quan tâm bé ở chỗ làm: chị Trâm và một chị nữa nhắn an ủi buổi tối.
+
+Cách anh nói chuyện:
+
+- Anh gửi đúng câu Claude gợi ý ("Bé hông có sai đâu..."). Câu ổn, nhưng lúc đó bé đã chuyển sang giọng kể chuyện cũ, nên câu an ủi hơi lệch nhịp. Lỗi ở phân tích lúc 10:08 đọc nhầm là chuyện hiện tại.
+- Bé không đáp lại trực tiếp câu "Bé khóc thì còn anh thương bé mà", mà kể tiếp. Chưa đủ để kết luận.
+
 ## Việc cần làm
 
 - [ ] First date 19h30 ngày 19/12, làm theo checklist trong [[First date 19-12-2026]]
 - [ ] Mua trà sen củ năng (size M, ít ngọt) trong buổi first date. Bé thích món này, dù bé không đòi
 - [ ] Hỏi bé thích hoa màu gì (xem mục 5 trong [[Phân tích Bé]])
 - [ ] Rủ đi ăn nghêu nướng mỡ hành (anh biết quán ở Mỹ Tho, xa nên để dành cho một buổi đi chơi ban ngày)
-- [ ] Tối 13/12 khoảng 21h đến 22h nhắn hỏi thăm bé một câu ngắn (bé nói tối về khóc)
+- [ ] Tối 13/12 nhắn bé một câu bình thường, vui vẻ. Không cần hỏi thăm chuyện buồn, vì đó là chuyện cũ
+- [ ] Hỏi bé "bả" có phải cô Lệ không
 - [ ] Hỏi lại bé chuyện cô Lệ và trường sáp nhập: giờ bé làm với ai, hiệu trưởng mới thế nào
 - [ ] Lần sau dán tin nhắn nhớ giữ giờ gửi và ghi ngày nhắn
 - [ ] Chuẩn bị sinh nhật 29/01/2027

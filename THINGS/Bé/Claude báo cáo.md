@@ -15,14 +15,32 @@ Mỗi lần anh dán tin nhắn, Claude ghi vào đây những gì đã làm và
 
 ## Anh cần làm
 
-- [ ] Đợi bé gõ xong rồi rep. Điều bé cần nghe nhất: không phải lỗi của bé. Gợi ý ở [[Cách rep bé]].
-- [ ] Tối 13/12 khoảng 21h đến 22h nhắn hỏi thăm bé một câu ngắn.
-- [ ] Dán đoạn 9:38 đến 10:08 (đang thiếu) và đoạn sau 10:08.
+- [ ] Đợi bé gõ xong rồi rep, giọng vui, bớt an ủi. Gợi ý ở [[Cách rep bé]], mục 10:13.
+- [ ] Tối 13/12 nhắn bé một câu bình thường, vui vẻ. Không cần hỏi thăm chuyện buồn.
+- [ ] Hỏi bé "bả" có phải cô Lệ không. Gợi ý ở [[Cách rep bé]].
+- [ ] Dán đoạn 9:38 đến 10:08 (đang thiếu) và đoạn sau 10:13.
 - [ ] Lần sau dán tin nhắn nhớ giữ giờ gửi, ghi ngày nhắn.
 - [ ] Hỏi bé chọn quán cho buổi 19/12 trước thứ Năm 17/12.
 - [ ] Chuyển repo sang private: vào Settings của repo trên GitHub, kéo xuống Danger zone. Repo đang public, ai cũng đọc được tên đầy đủ, ngày sinh và tin nhắn của bé.
 
+## 13-12-2026: tin nhắn 10:13, sửa lại cách hiểu đoạn 10:08
+
+Đã làm: chép tin nhắn vào [[Tin nhắn hằng ngày]], thêm mục mới đầu [[Cách rep bé]], sửa [[Nhật ký Bé]], [[Phân tích Bé]], [[First date 19-12-2026]].
+
+Claude đã đọc sai đoạn 10:08. Bé đang kể lại chuyện cũ ("đây là cú ghét đầu tiên của e", "lúc đó cũng tự ái ghê", "Xong tối đến chị Trâm còn nt an ủi"), không phải đang buồn ngay lúc đó. Gợi ý rep lúc 10:08 vì vậy nặng phần an ủi. Câu anh đã gửi vẫn ổn, không gây hại.
+
+Phát hiện:
+
+- "Bả" nhiều khả năng là cô Lệ (🟡): lần đầu ra mắt cô lơ bé, sau đó bé mới lấy được lòng tin. Cần bé xác nhận.
+- Bé ngại khi bị an ủi nhiều: "Chưa có buồn đến vậy mà tự nhiên an ủi tui dữ vậy" (🟡).
+- Bé bị chạm tự ái thì làm tới cùng để lật lại (🟡).
+- Bé chưa đáp lại trực tiếp câu "Bé khóc thì còn anh thương bé mà", chỉ kể tiếp.
+
+Bây giờ nên đổi giọng: giỡn lại, hỏi bả có phải cô Lệ không, khen bé lật kèo được.
+
 ## 13-12-2026: tin nhắn 10:08, bé buồn vì bị "bả" từ chối
+
+> [!warning] Đã sửa ở mục 10:13 bên trên: đây là chuyện cũ bé kể lại.
 
 Đã làm: chép tin nhắn vào [[Tin nhắn hằng ngày]] (ghép ảnh 29, 30), thêm mục mới đầu [[Cách rep bé]], cập nhật [[Nhật ký Bé]], [[Phân tích Bé]], [[First date 19-12-2026]].
 

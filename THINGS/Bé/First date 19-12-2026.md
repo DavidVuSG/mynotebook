@@ -53,7 +53,7 @@ Mấy chủ đề dễ mở lời:
 
 - Chuyện ở trường: vụ hiệu trưởng xong chưa. Bé sẽ thấy anh nhớ.
 - Chuyện cô Lệ "sát thủ" và chị Trâm, trường sáp nhập rồi giờ bé làm việc với ai. Khen bé vụ làm được với cô Lệ.
-- Vụ "bả" không muốn làm việc với bé (13/12): bé có tự nhắc thì nghe, nói lại là không phải lỗi bé. Bé không nhắc thì đừng khơi ra, buổi hẹn nên vui.
+- Vụ "cú ghét đầu tiên" (13/12): đây là chuyện cũ bé đã vượt qua. Nếu bé nhắc thì khen bé lật kèo được, đừng an ủi nhiều (bé ngại bị an ủi).
 - Hội nghị, chuyện bé phụ bếp cho bạn.
 - Phim Việt hài gần đây. Rủ bé đi xem phim là có luôn buổi hẹn thứ hai.
 - Món ăn quê, miền Tây. Danh sách món bé chưa thử là cớ cho mấy buổi hẹn sau.
