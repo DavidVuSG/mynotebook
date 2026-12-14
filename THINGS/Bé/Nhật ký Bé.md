@@ -57,11 +57,28 @@ Dấu hiệu tích cực (🟡):
 - Bé nói "Chắc biết ăn á a" về một bài anh gửi, giọng giỡn mà khen.
 - Bé tự sửa danh sách ốc giùm anh, anh xác nhận thì bé nói "Chính xác luôn".
 
+## 13-12-2026, 9:36: bé kể chuyện cô HT
+
+Điều mới:
+
+- Bé chủ động mở chuyện: "Gửi mấy tấm hình này cái e có chuyện để kể". Bé gửi ảnh trước, rồi kể chuyện cho anh nghe. Đây là lần đầu có bằng chứng rõ là bé tự bắt đầu cuộc nói chuyện.
+- Sự kiện ở Chánh Hưng, quận 8. Anh hỏi, bé xác nhận "Đr a". Vậy bé làm việc ở khu Sài Gòn.
+- Bé làm cùng chị Trâm. Hai chị em được giao "kẹp" (đi kèm, lo cho) cô HT.
+- Cô HT bị gọi là "sát thủ": khó tính, nghiêm khắc, "nhỏ xíu vậy thôi chứ quyền lực dữ lắm", làm việc rất cẩn trọng. Bé kể là hai chị em "lên bờ xuống ruộng mới tạo được lòng tin, làm việc được với cổ". Giọng kể có vẻ tự hào.
+
+Cách anh nói chuyện: anh hỏi "Em đi event gì nè" và nói được Chánh Hưng ở quận 8. Hỏi đúng chuyện bé muốn kể, có để ý chi tiết, nên giữ cách này.
+
+Chưa rõ:
+
+- "Cô HT" có phải cô hiệu trưởng trong vụ giấy tờ trước đó không? Nếu đúng thì đây là cùng một người khó tính mà bé đã chinh phục được.
+- Sau đó anh trả lời gì, bé còn kể gì nữa. Lần sau dán luôn đoạn sau.
+
 ## Việc cần làm
 
 - [ ] First date 19h30 ngày 19/12, làm theo checklist trong [[First date 19-12-2026]]
 - [ ] Mua trà sen củ năng (size M, ít ngọt) trong buổi first date. Bé thích món này, dù bé không đòi
 - [ ] Hỏi bé thích hoa màu gì (xem mục 5 trong [[Phân tích Bé]])
-- [ ] Rủ đi ăn nghêu nướng mỡ hành (anh biết quán ở Mỹ Tho)
+- [ ] Rủ đi ăn nghêu nướng mỡ hành (anh biết quán ở Mỹ Tho, xa nên để dành cho một buổi đi chơi ban ngày)
+- [ ] Hỏi lại bé chuyện cô HT: sự kiện xong chưa, cô có khen gì không
 - [ ] Lần sau dán tin nhắn nhớ giữ giờ gửi và ghi ngày nhắn
 - [ ] Chuẩn bị sinh nhật 29/01/2027

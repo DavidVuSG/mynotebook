@@ -21,6 +21,8 @@ Nên về lúc bé còn đang vui, đừng kéo tới lúc bé mệt.
 
 ## Chọn chỗ ăn
 
+Bé làm sự kiện ở khu Sài Gòn (có sự kiện ở Chánh Hưng, quận 8). Tối thứ Bảy nên chọn quán gần chỗ bé ở hoặc chỗ bé làm, để bé khỏi đi xa rồi về trễ. Quán nghêu nướng ở Mỹ Tho thì để dành cho một buổi đi chơi ban ngày.
+
 Theo gu của bé trong [[Bé]], ưu tiên từ trên xuống:
 
 1. Quán ốc: ốc hương trứng muối, gỏi ốc giác. Ốc là món bé thích nhất, quán ốc lại thoải mái, vừa ăn vừa nói chuyện được. Quán có nghêu nướng mỡ hành thì gọi thêm, bé đang tò mò món này.
@@ -50,6 +52,7 @@ Buổi đầu thì quà lớn là thừa. Muốn tặng thì một bông hoa ho�
 Mấy chủ đề dễ mở lời:
 
 - Chuyện ở trường: vụ hiệu trưởng xong chưa. Bé sẽ thấy anh nhớ.
+- Chuyện cô HT "sát thủ" và chị Trâm. Bé đang có chuyện muốn kể về sự kiện này, cứ hỏi tiếp.
 - Hội nghị, chuyện bé phụ bếp cho bạn.
 - Phim Việt hài gần đây. Rủ bé đi xem phim là có luôn buổi hẹn thứ hai.
 - Món ăn quê, miền Tây. Danh sách món bé chưa thử là cớ cho mấy buổi hẹn sau.

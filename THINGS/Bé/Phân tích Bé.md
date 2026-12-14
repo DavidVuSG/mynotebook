@@ -1,6 +1,6 @@
 ---
 name: Phân tích Bé
-description: Phân tích khách quan về bé, có mức độ chắc chắn cho từng nhận định, cập nhật 13/12/2026 (lần 2)
+description: Phân tích khách quan về bé, có mức độ chắc chắn cho từng nhận định, cập nhật 13/12/2026 (lần 3)
 ---
 
 # Phân tích Bé
@@ -31,11 +31,13 @@ Hiện mới có ba ngày tin nhắn (11 đến 13/12/2026), và chỉ những �
 | Không muốn nghe than phiền lúc bé đang không vui | 🟢 | Bé tự dặn |
 | Thích nghe chuyện mắc cười | 🟢 | Bé tự nói |
 | Bên ngoài gai góc, bên trong nhạy cảm | 🟢 | Bé tự mô tả, anh chưa tận mắt thấy |
-| Có trách nhiệm với công việc | 🟡 | Một lần: soạn giấy tờ, mang xuống trường lúc gần 5h |
+| Có trách nhiệm với công việc | 🟢 | Hai lần: soạn giấy tờ mang xuống trường lúc gần 5h; cùng chị Trâm "lên bờ xuống ruộng" để làm được với cô HT |
+| Kiên nhẫn với người khó tính, tự hào khi được tin | 🟡 | Một lần: chuyện cô HT, giọng kể có vẻ tự hào |
+| Phân biệt người khó tính (nhưng làm việc giỏi) với người trịch thượng | 🔴 | Bé nể cô HT dù cô rất khó, nhưng làm tới cùng với người nói chuyện khó nghe. Cần thêm ví dụ, và cần biết cô HT có phải người trong vụ trước không |
 | Rộng rãi với người tử tế, cứng với người trịch thượng | 🟡 | Một lần, vụ hiệu trưởng, và là lời bé kể về mình |
 | Hài hước, biết tự giễu | 🟡 | Một lần: vụ anh Khiêm 20k |
 | Dứt khoát, biết mình muốn gì | 🟢 | Trò chơi món ăn: gạch ❌ thẳng, tự sửa danh sách, tự kết thúc. Thấy nhiều lần trong cùng một đoạn |
-| Hay tự kể mình đang làm gì | 🟡 | Hội nghị, phụ bếp cho Hương: bé tự kể, anh không hỏi |
+| Hay tự kể mình đang làm gì | 🟢 | Ba lần: hội nghị, phụ bếp cho Hương, gửi ảnh sự kiện để kể chuyện cô HT |
 | Dễ bị ảnh hưởng bởi người xung quanh trong chuyện ăn uống | 🔴 | Một lần: hạn chế nước mía vì đồng nghiệp Marketing không cho uống |
 | Thấy anh đáng tin nên kể nhiều | 🔴 | Bé kể nhiều chuyện trong ba ngày, nhưng có thể bé vốn hay kể, hoặc đang trong giai đoạn làm quen |
 
@@ -45,6 +47,7 @@ Phần này chỉ ghi những gì thấy được, không đoán thay bé.
 
 Dấu hiệu tích cực (🟡):
 
+- Bé chủ động mở chuyện với anh: "Gửi mấy tấm hình này cái e có chuyện để kể" (13/12, 9:36). Đây là dấu hiệu rõ nhất tới giờ, vì bé tự tìm cớ để nói chuyện với anh.
 - Bé tự kể chuyện công việc và chuyện riêng.
 - Bé chơi trò món ăn tới cuối, còn sửa danh sách giùm anh.
 - Bé gửi sticker hôn gió sau "Thích ốc", và sticker "WOW~" khi anh hứa bữa sau mua nước ép.
@@ -54,7 +57,7 @@ Dấu hiệu tích cực (🟡):
 Chưa đủ dữ liệu (🔴):
 
 - Bé xem buổi 19/12 là hẹn hò hay đi chơi bạn bè?
-- Ai thường nhắn trước? Bé trả lời nhanh hay chậm?
+- Ai thường nhắn trước? Bé trả lời nhanh hay chậm? Mới có một lần thấy bé nhắn trước (9:36 ngày 13/12).
 - Bé có hỏi han lại anh không, hay chủ yếu kể chuyện mình? Trong đoạn ngày 13/12, bé không hỏi lại gì về anh, nhưng đó là trò chơi do anh dẫn nên chưa tính.
 
 Muốn trả lời mấy câu này cần tin nhắn cả hai chiều, có giờ gửi, trong nhiều ngày. Với dữ liệu hiện có thì chưa nói được bé thích anh hay chưa.
@@ -81,6 +84,7 @@ Hai chỗ nhìn qua thì như mâu thuẫn:
 - ~~Bé hạn chế nước mía vì sức khỏe hay giữ dáng?~~ Đã rõ ngày 13/12: vì đồng nghiệp bên Marketing không cho uống từ lúc làm sự kiện.
 - Bò nhúng giấm (Hương nấu): bé có thích không? Anh hỏi rồi, bé mới gửi sticker.
 - Ếch, lươn: bé thích hay không? Bé chỉ nói "Má ơi".
+- "Cô HT" có phải cô hiệu trưởng trong vụ giấy tờ trước không? Chị Trâm là đồng nghiệp thân hay chỉ làm chung?
 - "Thích hoa lá cây cỏ" là thích hoa tươi, cây trồng chậu, hay thích đi chỗ có cây như vườn, cánh đồng?
 
 ## 6. Cách nói chuyện
