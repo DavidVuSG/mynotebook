@@ -15,13 +15,12 @@ Mỗi lần anh dán tin nhắn, Claude ghi vào đây những gì đã làm và
 
 ## Anh cần làm
 
-- [ ] Tự bấm Merge PR #6 trên GitHub một lần. Sau đó quyền merge trong `.claude/settings.json` lên `main`, và các phiên sau Claude tự merge được.
-- [ ] Đợi bé gõ xong rồi rep, giọng vui, bớt an ủi. Gợi ý ở [[Cách rep bé]], mục 10:13.
-- [ ] Tối 13/12 nhắn bé một câu bình thường, vui vẻ. Không cần hỏi thăm chuyện buồn.
+- [x] Merge PR #6 (anh đã merge ngày 14/12). Quyền merge đã có trên `main`, phiên mới Claude tự merge được.
+- [ ] Tối 14/12, trước 23h: nhắn bé một câu chúc ngủ ngắn. Gợi ý ở [[Cách rep bé]], mục 14-12-2026.
 - [ ] Hỏi bé "bả" có phải cô Lệ không. Gợi ý ở [[Cách rep bé]].
 - [ ] Dán đoạn 9:38 đến 10:08 (đang thiếu) và đoạn sau 10:13.
 - [ ] Lần sau dán tin nhắn nhớ giữ giờ gửi, ghi ngày nhắn.
-- [ ] Hỏi bé chọn quán cho buổi 19/12 trước thứ Năm 17/12.
+- [ ] Sáng hoặc trưa 15/12: hỏi bé chọn ốc hay hủ tiếu Sa Đéc cho buổi 19/12 (hạn chót thứ Năm 17/12).
 - [ ] Chuyển repo sang private: vào Settings của repo trên GitHub, kéo xuống Danger zone. Repo đang public, ai cũng đọc được tên đầy đủ, ngày sinh và tin nhắn của bé.
 
 ## 13-12-2026: tin nhắn 10:13, sửa lại cách hiểu đoạn 10:08
@@ -57,6 +56,16 @@ Về phía anh:
 - "Bé khóc thì còn anh thương bé mà": ấm, và là lần đầu anh nói thẳng tình cảm trong đoạn đã dán. Phản ứng của bé sẽ cho biết nhiều điều, nhớ dán lên.
 - "Bé đừng cố hiểu điều gì ngoài khả năng mình nè": ý tốt, nhưng chữ "ngoài khả năng mình" dễ nghe như chê bé.
 - Thiếu câu nói rõ "không phải lỗi của bé". Đó là điều bé cần nghe nhất.
+
+## 14-12-2026, 22:38: gợi ý nhắn tối nay và ngày mai
+
+Chưa có tin nhắn mới sau 10:13 ngày 13/12. Lúc anh hỏi là 22:38 tối thứ Hai, gần giờ bé ngủ (23h).
+
+- Tối nay: một câu chúc ngủ ngắn, không mở chuyện mới. Quá 23h thì để sáng mai.
+- Ngày mai: chốt chỗ cho buổi 19/12, cho bé chọn giữa ốc và hủ tiếu Sa Đéc. Nếu tiện thì hỏi "bả" có phải cô Lệ không.
+- Tránh nhắc lại chuyện buồn hôm qua và đừng lặp lại "anh thương bé".
+
+Chi tiết ở [[Cách rep bé]], mục 14-12-2026.
 
 ## 14-12-2026: gom mọi thứ vào file
 
