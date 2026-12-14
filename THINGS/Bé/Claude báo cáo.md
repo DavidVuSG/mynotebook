@@ -15,6 +15,7 @@ Mỗi lần anh dán tin nhắn, Claude ghi vào đây những gì đã làm và
 
 ## Anh cần làm
 
+- [ ] Tự bấm Merge PR #6 trên GitHub một lần. Sau đó quyền merge trong `.claude/settings.json` lên `main`, và các phiên sau Claude tự merge được.
 - [ ] Đợi bé gõ xong rồi rep, giọng vui, bớt an ủi. Gợi ý ở [[Cách rep bé]], mục 10:13.
 - [ ] Tối 13/12 nhắn bé một câu bình thường, vui vẻ. Không cần hỏi thăm chuyện buồn.
 - [ ] Hỏi bé "bả" có phải cô Lệ không. Gợi ý ở [[Cách rep bé]].
